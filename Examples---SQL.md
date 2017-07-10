@@ -1,4 +1,4 @@
-Using frontend SQL to manipulate the data before showing it.
+Using frontend SQL to manipulate data before showing it.
 
 * [Preprocessing data](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/SQL.Preprocessing/Example.html)
 
