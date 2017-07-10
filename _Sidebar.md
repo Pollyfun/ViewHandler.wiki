@@ -5,7 +5,7 @@
 * [Examples - Basic](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Basic)
 
 **Feature examples**
-* [Examples - Dropdowns](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Dropdowns)
+* [Examples - Dropdown](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Dropdown)
 * [Examples - Advanced](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Advanced)
 * [Examples - Domino](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Domino)
 * [Examples - SQL](https://github.com/Pollyfun/ViewHandler/wiki/Examples---SQL)
