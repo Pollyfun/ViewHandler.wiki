@@ -1,5 +1,5 @@
-Domino backend
+Retrieving and showing data from a Domino backend
 
-* [Show Domino view](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.View/Example.html)
+* [Flat view](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.View/Example.html)
 
-* [Domino - restricttocategory](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.RestrictToCategory/Example.html)
+* [View - restricttocategory](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.RestrictToCategory/Example.html)
