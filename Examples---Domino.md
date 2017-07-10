@@ -1,5 +1,5 @@
 Domino backend
 
-* [Domino](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Example%2026/Example.html)
+* [Show Domino view](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.View/Example.html)
 
-* [Domino - restricttocategory](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Example%2027/Example.html)
+* [Domino - restricttocategory](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.RestrictToCategory/Example.html)
