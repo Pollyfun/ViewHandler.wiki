@@ -1,10 +1,9 @@
 **Getting started**
-
 * [Installation](https://github.com/Pollyfun/ViewHandler/wiki/Installation)
-* [Demo](https://github.com/Pollyfun/ViewHandler/wiki/Demo)
-* [Examples - Basic](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Basic)
 
 **Feature examples**
+* [Demo](https://github.com/Pollyfun/ViewHandler/wiki/Demo)
+* [Examples - Basic](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Basic)
 * [Examples - Dropdown](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Dropdown)
 * [Examples - Advanced](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Advanced)
 * [Examples - Domino](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Domino)
