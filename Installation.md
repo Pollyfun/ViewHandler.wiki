@@ -1,1 +1,3 @@
-Will be added shortly. For now, all the examples below are done.
+This section will be filled in shortly.
+
+For now, many usage examples are available in the rightside menu.
