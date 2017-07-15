@@ -2,7 +2,7 @@
 * [Installation](https://github.com/Pollyfun/ViewHandler/wiki/Installation)
 
 **Feature examples**
-* [Demo](https://github.com/Pollyfun/ViewHandler/wiki/Demo)
+* [Demo](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
 * [Examples - Basic](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Basic)
 * [Examples - Dropdown](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Dropdown)
 * [Examples - Advanced](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Advanced)
