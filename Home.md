@@ -2,4 +2,4 @@
 
 **Please use the sidebar on the right to navigate through this WIKI.**
 
-ViewHandler is a dynamic data view to filter, sort, group and summarize json-retrieved data. Uses lazy loading and supports SQL-queries against a local browser database.
+ViewHandler is a dynamic data grid used to view, filter, sort, group and summarize json-retrieved data. It uses lazy loading and supports SQL-queries against a local browser database.
