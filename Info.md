@@ -13,15 +13,15 @@
 
 
 ## Hello world
-First include one of the interface files on the page.
+Include one of the interface files on the page.
 ```javascript
 <script src="../../../Scripts/Interface/local.js"></script>
 ```
-Then create a div with a unique id (here "viewhandler" is used).
+Create a div with a unique id (here "viewhandler" is used).
 ```javascript
 <div id="viewhandler"></div>
 ```
-Then create the ViewHandler after the page has been loaded. createView() takes a configuration-object as input. It has two mandatory parameters.
+Call createView() after the page has been loaded. It takes a configuration-object as input. It has two mandatory parameters.
 * containerId: the id of the div created above.
 * configName: the name of the configuration used for this grid.
 ```javascript
@@ -30,13 +30,11 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 ```
 In a separate javascript-file that's included on the page (it can for example be called viewHandlerConfig.js),
-a callback function is triggered. Inside it all grid configurations are placed. In this case there's just one configuration called 'Example.config'.
+a callback function is triggered. Inside it all grid configurations are placed. In this case there's just one configuration called 'Example.config'. In this case a javascript object with data is created and then added to the grid with viewConfig.addData(data).
 ```javascript
 function configureView(viewConfig) {
    var configName = viewConfig.configName;
-
    if (configName === 'Example.config') {
-
       var data = [
          {
             "name": "Charity",
@@ -73,12 +71,11 @@ function configureView(viewConfig) {
             "formating": "yellow",
             "startdate": "October"
          }];
-
       viewConfig.addData(data);
    }
 }
 ```
-This will create a simple grid with 5 columns and 5 rows.
+This creates a simple grid with 5 columns and 5 rows. A working example can be seen [here](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromData/Example.html).
 
 
 ## Local data
