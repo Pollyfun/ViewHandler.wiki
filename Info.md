@@ -1,6 +1,6 @@
 
 <h2>Resources</h2>
-
+[jQuery](https://github.com/jquery/jquery)
 <h3>Internal dependencies</h3>
 * [jQuery](https://github.com/jquery/jquery)
 * [Bootstrap](https://github.com/twbs/bootstrap)
