@@ -4,7 +4,7 @@ Features that might be added.
 
 * Full code-coverage with unit-testing.
 
-* Include interface code for .NET backend.
+* Include interface code and examples for .NET backend.
 
 * Date-range column type.
 
