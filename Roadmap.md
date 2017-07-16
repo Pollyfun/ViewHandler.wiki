@@ -1,1 +1,9 @@
-Stuff to be done
+Features that might be added.
+
+* a
+
+* b
+
+* c
+
+
