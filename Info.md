@@ -38,7 +38,7 @@ function configureView(viewConfig) {
    if (configName === 'Example.config') {
 
       var data = [
-	             {
+         {
             "name": "Charity",
             "country": "United States",
             "duration": 143,
