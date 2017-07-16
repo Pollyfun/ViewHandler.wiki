@@ -10,3 +10,34 @@
 
 ### External dependencies
 * [jQuery](https://github.com/jquery/jquery)
+
+
+
+## Local data
+
+
+
+
+## Datasource
+
+
+
+
+## Domino backend
+
+```javascript
+var column = grid.getColumns()[grid.getColumnIndex("title")]
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
