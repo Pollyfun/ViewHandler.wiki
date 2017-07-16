@@ -8,7 +8,7 @@ Features that might be added.
 
 * Date-range column type.
 
-* Include text-search capability in all visble columns.
+* Include text-search capability in all visible columns.
 
 * Optional checkbox on each row to make them selectable.
 
