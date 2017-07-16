@@ -1,6 +1,6 @@
 Features that might be added.
 
-* Make a pure HTML/Javascript version. Making jQuery/Bootstrap dependency optional.
+* A pure HTML/Javascript version. Making jQuery/Bootstrap dependency optional.
 
 * Full code-coverage with unit-testing.
 
