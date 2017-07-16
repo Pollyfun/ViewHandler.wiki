@@ -29,8 +29,8 @@ document.addEventListener('DOMContentLoaded', function () {
   createView({ containerId: 'viewhandler', configName: 'Example.config' });
 });
 ```
-In a separate javascript-file that's included on the page (can be called for example viewHandlerConfig.js),
-a callback function is triggered. Inside this all grid configurations are placed. In this case there's just one configuration, called 'Example.config'.
+In a separate javascript-file that's included on the page (it can for example be called viewHandlerConfig.js),
+a callback function is triggered. Inside it all grid configurations are placed. In this case there's just one configuration, called 'Example.config'.
 ```javascript
 function configureView(viewConfig) {
    var configName = viewConfig.configName;
