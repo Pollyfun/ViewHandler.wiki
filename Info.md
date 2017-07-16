@@ -12,6 +12,17 @@
 * [jQuery](https://github.com/jquery/jquery)
 
 
+## Hello world
+To use ViewHandler, first include one of the interface files on the page.
+```javascript
+<script src="../../../Scripts/Interface/local.js"></script>
+```
+Then create a div with a unique id (here "viewhandler" is used).
+```javascript
+<div id="viewhandler"></div>
+```
+
+
 
 ## Local data
 
@@ -25,8 +36,10 @@
 
 ## Domino backend
 
+ViewHandler contains a javascript interface-file called domino.js that's used to simplify data retrieval from a Domino database. To use it the file has to be included.
+
 ```javascript
-var column = grid.getColumns()[grid.getColumnIndex("title")]
+<script src="../../../Scripts/Interface/domino.js"></script>
 ```
 
 
