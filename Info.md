@@ -21,7 +21,12 @@ Then create a div with a unique id (here "viewhandler" is used).
 ```javascript
 <div id="viewhandler"></div>
 ```
-
+Then create the ViewHandler after the page has been loaded.
+```javascript
+document.addEventListener('DOMContentLoaded', function () {
+  createView({ containerId: 'viewhandler', configName: 'Example.config' });
+});
+```
 
 
 ## Local data
@@ -41,7 +46,6 @@ ViewHandler contains a javascript interface-file called domino.js that's used to
 ```javascript
 <script src="../../../Scripts/Interface/domino.js"></script>
 ```
-
 
 
 
