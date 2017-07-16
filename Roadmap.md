@@ -1,9 +1,17 @@
 Features that might be added.
 
-* a
+* Make a pure HTML/Javascript version. Making jQuery/Bootstrap dependency optional.
 
-* b
+* Full code-coverage with unit-testing.
 
-* c
+* Include interface code for .NET backend.
+
+* Date-range column type.
+
+* Include text-search capability in all visble columns.
+
+* Optional checkbox on each row to make them selectable.
+
+* Domino views: show categorized views as categorized if no restricttocategory key is provided.
 
 
