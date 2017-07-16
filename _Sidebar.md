@@ -11,3 +11,6 @@
 
 **Unit tests**
 * [Unit tests](https://pollyfun.github.io/ViewHandler/ViewHandlerTester/TestResults-Online.html)
+
+**Misc**
+* [Roadmap](https://github.com/Pollyfun/ViewHandler/wiki/Roadmap)
