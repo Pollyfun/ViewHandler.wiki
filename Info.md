@@ -13,7 +13,7 @@
 
 
 ## Hello world
-To use ViewHandler, first include one of the interface files on the page.
+First include one of the interface files on the page.
 ```javascript
 <script src="../../../Scripts/Interface/local.js"></script>
 ```
