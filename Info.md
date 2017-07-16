@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 ```
 In a separate javascript-file that's included on the page (it can for example be called viewHandlerConfig.js),
-a callback function is triggered. Inside it all grid configurations are placed. In this case there's just one configuration, called 'Example.config'.
+a callback function is triggered. Inside it all grid configurations are placed. In this case there's just one configuration called 'Example.config'.
 ```javascript
 function configureView(viewConfig) {
    var configName = viewConfig.configName;
@@ -78,6 +78,7 @@ function configureView(viewConfig) {
    }
 }
 ```
+This will create a simple grid with 5 columns and 5 rows.
 
 
 ## Local data
