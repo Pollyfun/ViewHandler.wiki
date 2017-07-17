@@ -90,9 +90,11 @@ This creates a simple grid with 5 columns and 5 rows. A working example can be s
 
 ## Domino backend
 
-Domino views can easily be shown in the ViewHandler grid. Follow the Hello world example.
+Domino views can easily be shown in the ViewHandler grid. 
 
-Then include the domino.js interface file on the page (instead of local.js)
+### Flat view
+
+Follow the Hello world example. Then include the domino.js interface file on the page (instead of local.js)
 ```javascript
 <script src="../../../Scripts/Interface/domino.js"></script>
 ```
