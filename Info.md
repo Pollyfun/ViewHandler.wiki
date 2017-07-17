@@ -91,12 +91,12 @@ This creates a simple grid with 5 columns and 5 rows. A working example can be s
 
 ## Domino backend
 
-ViewHandler contains a javascript interface-file called domino.js that's used to simplify data retrieval from a Domino database. To use it the file has to be included.
+Domino views can easily be shown in the ViewHandler grid.
 
+Include the domino.js interface file on the page.
 ```javascript
-<script src="../../../Scripts/Interface/domino.js"></script>
+<script src="../../../Scripts/Interface/local.js"></script>
 ```
-
 
 
 
