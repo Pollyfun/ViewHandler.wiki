@@ -5,6 +5,7 @@
 * <a href="#wiki-header-constructor">**Constructor**</a>
   * <a href="#wiki-constructor">new ViewHandler</a>
 * <a href="#wiki-header-core">**ViewHandler**</a>
+  * <a href="#wiki-createView">createView</a>
   * <a href="#wiki-getContainerId">getContainerId</a>
   * <a href="#wiki-getWindow">getWindow</a>
   * <a href="#wiki-getIframeDocument">getIframeDocument</a>
@@ -34,7 +35,6 @@
   * <a href="#wiki-getColumnInfoFromIndex">getColumnInfoFromIndex</a>
   * <a href="#wiki-getSQLSelect">getSQLSelect</a>
   * <a href="#wiki-extractCellValue">extractCellValue</a>
-  * <a href="#wiki-createView">createView</a>
   * <a href="#wiki-addPostConfigurationCallback">addPostConfigurationCallback</a>
   * <a href="#wiki-getSharedCallback">getSharedCallback</a>
   * <a href="#wiki-addDataStoreConfigurator">addDataStoreConfigurator</a>
@@ -107,10 +107,9 @@ Example usage, taken from [the basic Slickgrid example](http://mleibman.github.c
 
 # <a name="header-core" href="API#wiki-header-core">#</a> ViewHandler
 
-<a name="init" href="API#wiki-init">#</a> ViewHandler.<b>init</b>(<i></i>)
+<a name="createView" href="API#wiki-createView">#</a> ViewHandler.<b>createView</b>(<i>containerId, configName, viewHandlerPath, callback</i>)
 
 --- fill in info ---
-
 
 <a name="getContainerId" href="API#wiki-getContainerId">#</a> ViewHandler.<b>getContainerId</b>(<i>containerId</i>)
 
@@ -225,10 +224,6 @@ Example usage, taken from [the basic Slickgrid example](http://mleibman.github.c
 --- fill in info ---
 
 <a name="extractCellValue" href="API#wiki-extractCellValue">#</a> ViewHandler.<b>extractCellValue</b>(<i>value, containerId</i>)
-
---- fill in info ---
-
-<a name="createView" href="API#wiki-createView">#</a> ViewHandler.<b>createView</b>(<i>containerId, configName, viewHandlerPath, callback</i>)
 
 --- fill in info ---
 
