@@ -34,8 +34,7 @@ In a separate javascript-file that's included on the page (it can for example be
 a callback function is triggered. Inside it all grid configurations are placed. In this case there's just one configuration called 'Example.config'. In this case a javascript object with data is created and then added to the grid with viewConfig.addData(data).
 ```javascript
 function configureView(viewConfig) {
-   var configName = viewConfig.configName;
-   if (configName === 'Example.config') {
+   if (viewConfig.configName=== 'Example.config') {
       var data = [
          {
             "name": "Charity",
@@ -91,20 +90,19 @@ This creates a simple grid with 5 columns and 5 rows. A working example can be s
 
 ## Domino backend
 
-Domino views can easily be shown in the ViewHandler grid. Follow the Hello world example
+Domino views can easily be shown in the ViewHandler grid. Follow the Hello world example.
 
-Include the domino.js interface file on the page (instead of local.js)
+Then include the domino.js interface file on the page (instead of local.js)
 ```javascript
 <script src="../../../Scripts/Interface/domino.js"></script>
 ```
 
 In a separate javascript-file, add the path and the viewname or the viewalias.
-Here you also configure the columns. The title tag below matches the title of the column.
+Here you also configure the columns. The title tag matches the title of the column.
 
 ```javascript
 function configureView(viewConfig) {
-   var configName = viewConfig.configName;
-   if (configName === 'Example.config') {
+   if (viewConfig.configName=== 'Example.config') {
       viewConfig.addDataStore('/demos/xpages.nsf/xsp Core Controls view');
 
       viewConfig.addColumns([
