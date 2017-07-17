@@ -34,7 +34,7 @@ In a separate javascript-file that's included on the page (it can for example be
 a callback function is triggered. Inside it all grid configurations are placed. In this case there's just one configuration called 'Example.config'. In this case a javascript object with data is created and then added to the grid with viewConfig.addData(data).
 ```javascript
 function configureView(viewConfig) {
-   if (viewConfig.configName=== 'Example.config') {
+   if (viewConfig.configName === 'Example.config') {
       var data = [
          {
             "name": "Charity",
@@ -102,7 +102,7 @@ Here you also configure the columns (optional). The title tag matches the title 
 
 ```javascript
 function configureView(viewConfig) {
-   if (viewConfig.configName=== 'Example.config') {
+   if (viewConfig.configName === 'Example.config') {
       viewConfig.addDataStore('/demos/xpages.nsf/xsp Core Controls view');
 
       viewConfig.addColumns([
@@ -124,7 +124,7 @@ It's possible to filter on a category in a categorized view. This is done by pro
 
 ```javascript
 function configureView(viewConfig) {
-   if (viewConfig.configName=== 'Example.config') {
+   if (viewConfig.configName === 'Example.config') {
       viewConfig.addDataStore('/demos/xpages.nsf/AuthorView', 'Dean Koontz');
    }
 }
