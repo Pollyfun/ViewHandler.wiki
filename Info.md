@@ -100,7 +100,7 @@ Follow the Hello world example. Then include the domino.js interface file on the
 ```
 
 In a separate javascript-file, add the path and the viewname or the viewalias.
-Here you also configure the columns (optional). The title tag matches the title of the column.
+Here you can also configure the columns (optional). The title tag matches the title of the column.
 The column widths are automatically extracted by using ReadDesign, but can be overridden with the width tag.
 
 ```javascript
