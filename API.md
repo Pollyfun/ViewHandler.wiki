@@ -105,13 +105,13 @@ Example usage, taken from [the basic Slickgrid example](http://mleibman.github.c
     grid = new Slick.Grid("#myGrid", data, columns, options);
 ```
 
-# <a name="header-core" href="Slick.Grid#wiki-header-core">#</a> ViewHandler
+# <a name="header-core" href="API#wiki-header-core">#</a> ViewHandler
 
-<a name="init" href="Slick.Grid#wiki-init">#</a> ViewHandler.<b>init</b>(<i></i>)
+<a name="init" href="API#wiki-init">#</a> ViewHandler.<b>init</b>(<i></i>)
 
 Initializes the grid. 
 
-<a name="init" href="Slick.Grid#wiki-getContainerId">#</a> ViewHandler.<b>getContainerId</b>(<i></i>)
+<a name="getContainerId" href="API#wiki-getContainerId">#</a> ViewHandler.<b>getContainerId</b>(<i></i>)
 
 Initializes the grid. 
 
