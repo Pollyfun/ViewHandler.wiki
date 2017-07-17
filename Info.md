@@ -101,6 +101,7 @@ Follow the Hello world example. Then include the domino.js interface file on the
 
 In a separate javascript-file, add the path and the viewname or the viewalias.
 Here you also configure the columns (optional). The title tag matches the title of the column.
+The column widths are automatically extracted by using ReadDesign, but can be overridden with the width tag.
 
 ```javascript
 function configureView(viewConfig) {
@@ -109,9 +110,9 @@ function configureView(viewConfig) {
 
       viewConfig.addColumns([
          { title: ' ', type: COLUMN.HIDDEN },
-         { title: 'Date', type: COLUMN.LABEL, width: 100, sort: true, sortOrder: 'descending' },
-         { title: 'Author', type: COLUMN.DROPDOWN, width: 130 },
-         { title: 'Subject', type: COLUMN.LABEL, width: 420 },
+         { title: 'Date', type: COLUMN.LABEL, sort: true, sortOrder: 'descending' },
+         { title: 'Author', type: COLUMN.DROPDOWN },
+         { title: 'Subject', type: COLUMN.LABEL },
          { title: 'category', type: COLUMN.DROPDOWN, width: 140 },
          { title: 'test control', type: COLUMN.LABEL, width: 240 }
       ]);
@@ -131,6 +132,6 @@ function configureView(viewConfig) {
    }
 }
 ```
-
+A working example can be seen [here](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.RestrictToCategory/Example.html).
 
 
