@@ -91,15 +91,33 @@ This creates a simple grid with 5 columns and 5 rows. A working example can be s
 
 ## Domino backend
 
-Domino views can easily be shown in the ViewHandler grid.
+Domino views can easily be shown in the ViewHandler grid. Follow the Hello world example
 
-Include the domino.js interface file on the page.
+Include the domino.js interface file on the page (instead of local.js)
 ```javascript
-<script src="../../../Scripts/Interface/local.js"></script>
+<script src="../../../Scripts/Interface/domino.js"></script>
 ```
 
+In a separate javascript-file, add the path and the viewname or the viewalias.
+Here you also configure the columns. The title tag below matches the title of the column.
 
+```javascript
+function configureView(viewConfig) {
+   var configName = viewConfig.configName;
+   if (configName === 'Example.config') {
+      viewConfig.addDataStore('/demos/xpages.nsf/xsp Core Controls view');
 
+      viewConfig.addColumns([
+         { title: ' ', type: COLUMN.HIDDEN },
+         { title: 'Date', type: COLUMN.LABEL, width: 100, sort: true, sortOrder: 'descending' },
+         { title: 'Author', type: COLUMN.DROPDOWN, width: 130 },
+         { title: 'Subject', type: COLUMN.LABEL, width: 420 },
+         { title: 'category', type: COLUMN.DROPDOWN, width: 140 },
+         { title: 'test control', type: COLUMN.LABEL, width: 240 }
+      ]);
+   }
+}
+```
 
 
 
