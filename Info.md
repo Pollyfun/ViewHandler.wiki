@@ -98,7 +98,7 @@ Then include the domino.js interface file on the page (instead of local.js)
 ```
 
 In a separate javascript-file, add the path and the viewname or the viewalias.
-Here you also configure the columns. The title tag matches the title of the column.
+Here you also configure the columns (optional). The title tag matches the title of the column.
 
 ```javascript
 function configureView(viewConfig) {
@@ -116,11 +116,19 @@ function configureView(viewConfig) {
    }
 }
 ```
+A working example can be seen [here](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Domino).
 
+### Restrictocategory
 
+It's possible to filter on category in a categorized view. This done by providing the filter value when adding the datastore.
 
-
-
+```javascript
+function configureView(viewConfig) {
+   if (viewConfig.configName=== 'Example.config') {
+      viewConfig.addDataStore('/demos/xpages.nsf/AuthorView', category);
+   }
+}
+```
 
 
 
