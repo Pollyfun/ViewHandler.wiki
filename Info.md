@@ -120,7 +120,7 @@ A working example can be seen [here](https://github.com/Pollyfun/ViewHandler/wik
 
 ### Restrictocategory
 
-It's possible to filter on category in a categorized view. This done by providing the filter value when adding the datastore.
+It's possible to filter on a category in a categorized view. This is done by providing the filter value when adding the datastore.
 
 ```javascript
 function configureView(viewConfig) {
