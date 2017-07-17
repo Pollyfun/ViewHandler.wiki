@@ -119,7 +119,6 @@ function configureView(viewConfig) {
    }
 }
 ```
-A working example can be seen [here](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.View/Example.html).
 
 ### Restrictocategory
 
@@ -132,7 +131,5 @@ function configureView(viewConfig) {
    }
 }
 ```
-A working example can be seen [here](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Domino.RestrictToCategory/Example.html).
-
 Domino examples can be seen [here](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Domino).
 
