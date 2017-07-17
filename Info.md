@@ -133,7 +133,3 @@ function configureView(viewConfig) {
 ```
 Domino examples can be seen [here](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Domino).
 
-
-## Configuration
-
-
