@@ -1,3 +1,5 @@
+UNDER CONSTRUCTION !! 👍 
+
 > [Wiki](Home) ▸ [[API Reference]] ▸ **ViewHandler**
 
 # Table of Contents
@@ -57,9 +59,9 @@
  
 
 
-# <a name="header-constructor" href="Slick.Grid#wiki-header-constructor">#</a> Constructor
+# <a name="header-constructor" href="API#wiki-header-constructor">#</a> Constructor
 
-<a name="constructor" href="Slick.Grid#wiki-constructor">#</a> var grid = new Slick.Grid(<i>container, data, columns, options</i>);
+<a name="constructor" href="API#wiki-constructor">#</a> var grid = new ViewHandler(<i>container, data, columns, options</i>);
 
 >`container` - Container node to create the grid in. This can be a DOM Element, a jQuery node, or a jQuery selector.
 >
@@ -71,7 +73,7 @@
 
 Create an instance of the grid.
 
-Example usage, taken from [the basic Slickgrid example](http://mleibman.github.com/SlickGrid/examples/example1-simple.html):
+Example usage, taken from [the basic ViewHandler example](http://mleibman.github.com/SlickGrid/examples/example1-simple.html):
 
 ```javascript
   var grid;
@@ -102,7 +104,7 @@ Example usage, taken from [the basic Slickgrid example](http://mleibman.github.c
       };
     }
 
-    grid = new Slick.Grid("#myGrid", data, columns, options);
+    grid = new ViewHandler("#myGrid", data, columns, options);
 ```
 
 # <a name="header-core" href="API#wiki-header-core">#</a> ViewHandler
@@ -288,11 +290,11 @@ Example usage, taken from [the basic Slickgrid example](http://mleibman.github.c
 
 Called after plugins are registered. Normally, this is called by the constructor, so you don't need to call it. However, in certain cases you may need to delay the initialization until some other process has finished. In that case, set the `explicitInitialization` option to `true` and call the `grid.init()` manually.
 
-<a name="getData" href="Slick.Grid#wiki-getData">#</a> ViewHandler.<b>getData</b>(<i></i>)
+<a name="getData" href="API#wiki-getData">#</a> ViewHandler.<b>getData</b>(<i></i>)
 
 Returns an array of every data object, unless you're using `DataView` in which case it returns a DataView object.
 
-<a name="getDataItem" href="Slick.Grid#wiki-getDataItem">#</a> ViewHandler.<b>getDataItem</b>(<i>index</i>)
+<a name="getDataItem" href="API#wiki-getDataItem">#</a> ViewHandler.<b>getDataItem</b>(<i>index</i>)
 
 >`index` - Item index.
 
@@ -302,7 +304,7 @@ Returns the databinding item at a given position.
 var id15 = grid.getDataItem(14).id;
 ```
 
-<a name="setData" href="Slick.Grid#wiki-setData">#</a> ViewHandler.<b>setData</b>(<i>newData, scrollToTop</i>)
+<a name="setData" href="API#wiki-setData">#</a> ViewHandler.<b>setData</b>(<i>newData, scrollToTop</i>)
 
 >`data` - New databinding source. This can either be a regular JavaScript array or a custom object exposing `getItem(index)` and `getLength()` functions.
 
@@ -310,7 +312,7 @@ var id15 = grid.getDataItem(14).id;
 
 Sets a new source for databinding and removes all rendered rows.  Note that this doesn't render the new rows - you can follow it with a call to `render()` to do that.
 
-<a name="getDataLength" href="Slick.Grid#wiki-getDataLength">#</a> ViewHandler.<b>getDataLength</b>(<i></i>)
+<a name="getDataLength" href="API#wiki-getDataLength">#</a> ViewHandler.<b>getDataLength</b>(<i></i>)
 
 Returns the size of the databinding source.
 ```javascript
@@ -320,22 +322,22 @@ for (var i=0; i<grid.getDataLength() ; i++) {
   ids.push(grid.getDataItem(i).id);
 }
 ```
-<a name="getOptions" href="Slick.Grid#wiki-getOptions">#</a> grid.<b>getOptions</b>(<i></i>)
+<a name="getOptions" href="API#wiki-getOptions">#</a> grid.<b>getOptions</b>(<i></i>)
 
 Returns an object containing all of the Grid options set on the grid. [See a list of Grid Options here](https://github.com/mleibman/SlickGrid/wiki/Grid-Options).
 ```javascript
 // Find all elements that are currently selected
 var $selectedCells = $('.' + grid.getOptions().selectedCellCssClass);
 ```
-<a name="getSelectedRows" href="Slick.Grid#wiki-getSelectedRows">#</a> grid.<b>getSelectedRows</b>(<i></i>)
+<a name="getSelectedRows" href="API#wiki-getSelectedRows">#</a> grid.<b>getSelectedRows</b>(<i></i>)
 
 Returns an array of row indices corresponding to the currently selected rows.
 
-<a name="getSelectionModel" href="Slick.Grid#wiki-getSelectionModel">#</a> grid.<b>getSelectionModel</b>(<i></i>)
+<a name="getSelectionModel" href="API#wiki-getSelectionModel">#</a> grid.<b>getSelectionModel</b>(<i></i>)
 
 Returns the current SelectionModel. [See here for more information about SelectionModels](https://github.com/mleibman/SlickGrid/wiki/Handling-selection).
 
-<a name="setOptions" href="Slick.Grid#wiki-setOptions">#</a> grid.<b>setOptions</b>(<i>options</i>)
+<a name="setOptions" href="API#wiki-setOptions">#</a> grid.<b>setOptions</b>(<i>options</i>)
 
 > `options` - An object with configuration options.
 
@@ -350,7 +352,7 @@ grid.setSelectedRows([0]);
 // get the elements for the selected cells
 $('.newSelection');
 ```
-<a name="setSelectedRows" href="Slick.Grid#wiki-setSelectedRows">#</a> grid.<b>setSelectedRows</b>(<i>rowsArray</i>)
+<a name="setSelectedRows" href="API#wiki-setSelectedRows">#</a> grid.<b>setSelectedRows</b>(<i>rowsArray</i>)
 
 > `rowsArray` - An array of row numbers.
 
