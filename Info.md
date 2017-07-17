@@ -125,7 +125,7 @@ It's possible to filter on a category in a categorized view. This is done by pro
 ```javascript
 function configureView(viewConfig) {
    if (viewConfig.configName=== 'Example.config') {
-      viewConfig.addDataStore('/demos/xpages.nsf/AuthorView', category);
+      viewConfig.addDataStore('/demos/xpages.nsf/AuthorView', 'Dean Koontz');
    }
 }
 ```
