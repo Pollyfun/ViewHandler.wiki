@@ -111,54 +111,182 @@ Example usage, taken from [the basic Slickgrid example](http://mleibman.github.c
 
 --- fill in info ---
 
+
 <a name="getContainerId" href="API#wiki-getContainerId">#</a> ViewHandler.<b>getContainerId</b>(<i></i>)
 
 --- fill in info ---
 
-<a name="NAME" href="API#wiki-getContainerId">#</a> ViewHandler.<b>getContainerId</b>(<i></i>)
-<a name="NAME" href="API#wiki-getWindow">#</a> ViewHandler.<b>getWindow</b>(<i></i>)
-<a name="NAME" href="API#wiki-getIframeDocument">#</a> ViewHandler.<b>getIframeDocument</b>(<i></i>)
-<a name="NAME" href="API#wiki-resetFilter">#</a> ViewHandler.<b>resetFilter</b>(<i></i>)
-<a name="NAME" href="API#wiki-resizeIframe">#</a> ViewHandler.<b>resizeIframe</b>(<i></i>)
-<a name="NAME" href="API#wiki-setIframeHeight">#</a> ViewHandler.<b>setIframeHeight</b>(<i></i>)
-<a name="NAME" href="API#wiki-setIframeWidth">#</a> ViewHandler.<b>setIframeWidth</b>(<i></i>)
-<a name="NAME" href="API#wiki-clickedOnParentForm">#</a> ViewHandler.<b>clickedOnParentForm</b>(<i></i>)
-<a name="NAME" href="API#wiki-refreshWindow">#</a> ViewHandler.<b>refreshWindow</b>(<i></i>)
-<a name="NAME" href="API#wiki-getExcelColumnsParam">#</a> ViewHandler.<b>getExcelColumnsParam</b>(<i></i>)
-<a name="NAME" href="API#wiki-retrieveFilterData">#</a> ViewHandler.<b>retrieveFilterData</b>(<i></i>)
-<a name="NAME" href="API#wiki-getOffsetY">#</a> ViewHandler.<b>getOffsetY</b>(<i></i>)
-<a name="NAME" href="API#wiki-createExcel">#</a> ViewHandler.<b>createExcel</b>(<i></i>)
-<a name="NAME" href="API#wiki-doFullSearch">#</a> ViewHandler.<b>doFullSearch</b>(<i></i>)
-<a name="NAME" href="API#wiki-hasGlobalSearch">#</a> ViewHandler.<b>hasGlobalSearch</b>(<i></i>)
-<a name="NAME" href="API#wiki-printFilters">#</a> ViewHandler.<b>printFilters</b>(<i></i>)
-<a name="NAME" href="API#wiki-refreshDrop">#</a> ViewHandler.<b>refreshDrop</b>(<i></i>)
-<a name="NAME" href="API#wiki-createGroup">#</a> ViewHandler.<b>createGroup</b>(<i></i>)
-<a name="NAME" href="API#wiki-getGroupFromCollection">#</a> ViewHandler.<b>getGroupFromCollection</b>(<i></i>)
-<a name="NAME" href="API#wiki-selectMembersFromGroup">#</a> ViewHandler.<b>selectMembersFromGroup</b>(<i></i>)
-<a name="NAME" href="API#wiki-createDOMOption">#</a> ViewHandler.<b>createDOMOption</b>(<i></i>)
-<a name="NAME" href="API#wiki-createActiveFilterDOM">#</a> ViewHandler.<b>createActiveFilterDOM</b>(<i></i>)
-<a name="NAME" href="API#wiki-query">#</a> ViewHandler.<b>query</b>(<i></i>)
-<a name="NAME" href="API#wiki-queryParam1">#</a> ViewHandler.<b>queryParam1</b>(<i></i>)
-<a name="NAME" href="API#wiki-getColumnInfoQty">#</a> ViewHandler.<b>getColumnInfoQty</b>(<i></i>)
-<a name="NAME" href="API#wiki-getColumnInfoFromTitle">#</a> ViewHandler.<b>getColumnInfoFromTitle</b>(<i></i>)
-<a name="NAME" href="API#wiki-getColumnInfoFromIndex">#</a> ViewHandler.<b>getColumnInfoFromIndex</b>(<i></i>)
-<a name="NAME" href="API#wiki-getSQLSelect">#</a> ViewHandler.<b>getSQLSelect</b>(<i></i>)
-<a name="NAME" href="API#wiki-extractCellValue">#</a> ViewHandler.<b>extractCellValue</b>(<i></i>)
-<a name="NAME" href="API#wiki-createView">#</a> ViewHandler.<b>createView</b>(<i></i>)
-<a name="NAME" href="API#wiki-addPostConfigurationCallback">#</a> ViewHandler.<b>addPostConfigurationCallback</b>(<i></i>)
-<a name="NAME" href="API#wiki-getSharedCallback">#</a> ViewHandler.<b>getSharedCallback</b>(<i></i>)
-<a name="NAME" href="API#wiki-addDataStoreConfigurator">#</a> ViewHandler.<b>addDataStoreConfigurator</b>(<i></i>)
-<a name="NAME" href="API#wiki-getDataStoreConfigurator">#</a> ViewHandler.<b>getDataStoreConfigurator</b>(<i></i>)
-<a name="NAME" href="API#wiki-addRetrieveDataFunction">#</a> ViewHandler.<b>addRetrieveDataFunction</b>(<i></i>)
-<a name="NAME" href="API#wiki-getRetrieveDataFunction">#</a> ViewHandler.<b>getRetrieveDataFunction</b>(<i></i>)
-<a name="NAME" href="API#wiki-getDataStoresLooped">#</a> ViewHandler.<b>getDataStoresLooped</b>(<i></i>)
-<a name="NAME" href="API#wiki-finalizeConfiguration">#</a> ViewHandler.<b>finalizeConfiguration</b>(<i></i>)
-<a name="NAME" href="API#wiki-hasGlobalData">#</a> ViewHandler.<b>hasGlobalData</b>(<i></i>)
-<a name="NAME" href="API#wiki-createGlobalData">#</a> ViewHandler.<b>createGlobalData</b>(<i></i>)
-<a name="NAME" href="API#wiki-appendGlobalData">#</a> ViewHandler.<b>appendGlobalData</b>(<i></i>)
-<a name="NAME" href="API#wiki-refreshProgress">#</a> ViewHandler.<b>refreshProgress</b>(<i></i>)
-<a name="NAME" href="API#wiki-getViewConfig">#</a> ViewHandler.<b>getViewConfig</b>(<i></i>)
-<a name="NAME" href="API#wiki-refreshDOM">#</a> ViewHandler.<b>refreshDOM</b>(<i></i>)
+<a name="getWindow" href="API#wiki-getWindow">#</a> ViewHandler.<b>getWindow</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getIframeDocument" href="API#wiki-getIframeDocument">#</a> ViewHandler.<b>getIframeDocument</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="resetFilter" href="API#wiki-resetFilter">#</a> ViewHandler.<b>resetFilter</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="resizeIframe" href="API#wiki-resizeIframe">#</a> ViewHandler.<b>resizeIframe</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="setIframeHeight" href="API#wiki-setIframeHeight">#</a> ViewHandler.<b>setIframeHeight</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="setIframeWidth" href="API#wiki-setIframeWidth">#</a> ViewHandler.<b>setIframeWidth</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="clickedOnParentForm" href="API#wiki-clickedOnParentForm">#</a> ViewHandler.<b>clickedOnParentForm</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="refreshWindow" href="API#wiki-refreshWindow">#</a> ViewHandler.<b>refreshWindow</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getExcelColumnsParam" href="API#wiki-getExcelColumnsParam">#</a> ViewHandler.<b>getExcelColumnsParam</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="retrieveFilterData" href="API#wiki-retrieveFilterData">#</a> ViewHandler.<b>retrieveFilterData</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getOffsetY" href="API#wiki-getOffsetY">#</a> ViewHandler.<b>getOffsetY</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="createExcel" href="API#wiki-createExcel">#</a> ViewHandler.<b>createExcel</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="doFullSearch" href="API#wiki-doFullSearch">#</a> ViewHandler.<b>doFullSearch</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="hasGlobalSearch" href="API#wiki-hasGlobalSearch">#</a> ViewHandler.<b>hasGlobalSearch</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="printFilters" href="API#wiki-printFilters">#</a> ViewHandler.<b>printFilters</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="refreshDrop" href="API#wiki-refreshDrop">#</a> ViewHandler.<b>refreshDrop</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="createGroup" href="API#wiki-createGroup">#</a> ViewHandler.<b>createGroup</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getGroupFromCollection" href="API#wiki-getGroupFromCollection">#</a> ViewHandler.<b>getGroupFromCollection</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="selectMembersFromGroup" href="API#wiki-selectMembersFromGroup">#</a> ViewHandler.<b>selectMembersFromGroup</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="createDOMOption" href="API#wiki-createDOMOption">#</a> ViewHandler.<b>createDOMOption</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="createActiveFilterDOM" href="API#wiki-createActiveFilterDOM">#</a> ViewHandler.<b>createActiveFilterDOM</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="query" href="API#wiki-query">#</a> ViewHandler.<b>query</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="queryParam1" href="API#wiki-queryParam1">#</a> ViewHandler.<b>queryParam1</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getColumnInfoQty" href="API#wiki-getColumnInfoQty">#</a> ViewHandler.<b>getColumnInfoQty</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getColumnInfoFromTitle" href="API#wiki-getColumnInfoFromTitle">#</a> ViewHandler.<b>getColumnInfoFromTitle</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getColumnInfoFromIndex" href="API#wiki-getColumnInfoFromIndex">#</a> ViewHandler.<b>getColumnInfoFromIndex</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getSQLSelect" href="API#wiki-getSQLSelect">#</a> ViewHandler.<b>getSQLSelect</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="extractCellValue" href="API#wiki-extractCellValue">#</a> ViewHandler.<b>extractCellValue</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="createView" href="API#wiki-createView">#</a> ViewHandler.<b>createView</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="addPostConfigurationCallback" href="API#wiki-addPostConfigurationCallback">#</a> ViewHandler.<b>addPostConfigurationCallback</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getSharedCallback" href="API#wiki-getSharedCallback">#</a> ViewHandler.<b>getSharedCallback</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="addDataStoreConfigurator" href="API#wiki-addDataStoreConfigurator">#</a> ViewHandler.<b>addDataStoreConfigurator</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getDataStoreConfigurator" href="API#wiki-getDataStoreConfigurator">#</a> ViewHandler.<b>getDataStoreConfigurator</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="addRetrieveDataFunction" href="API#wiki-addRetrieveDataFunction">#</a> ViewHandler.<b>addRetrieveDataFunction</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getRetrieveDataFunction" href="API#wiki-getRetrieveDataFunction">#</a> ViewHandler.<b>getRetrieveDataFunction</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getDataStoresLooped" href="API#wiki-getDataStoresLooped">#</a> ViewHandler.<b>getDataStoresLooped</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="finalizeConfiguration" href="API#wiki-finalizeConfiguration">#</a> ViewHandler.<b>finalizeConfiguration</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="hasGlobalData" href="API#wiki-hasGlobalData">#</a> ViewHandler.<b>hasGlobalData</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="createGlobalData" href="API#wiki-createGlobalData">#</a> ViewHandler.<b>createGlobalData</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="appendGlobalData" href="API#wiki-appendGlobalData">#</a> ViewHandler.<b>appendGlobalData</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="refreshProgress" href="API#wiki-refreshProgress">#</a> ViewHandler.<b>refreshProgress</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="getViewConfig" href="API#wiki-getViewConfig">#</a> ViewHandler.<b>getViewConfig</b>(<i></i>)
+
+--- fill in info ---
+
+<a name="refreshDOM" href="API#wiki-refreshDOM">#</a> ViewHandler.<b>refreshDOM</b>(<i></i>)
+
+--- fill in info ---
 
 
 
