@@ -460,11 +460,11 @@ Optional setting to be used as desired.
 
 <a name="column-tag" href="API#wiki-column-tag">#</a> <b>tag</b>
 
-Optional setting to be used as desired. Deprecated.
+Deprecated. Optional setting to be used as desired.
 
 <a name="column-link" href="API#wiki-column-link">#</a> <b>link</b>
 
-`true` Creates a link to the document. Used only for Domino backends. Deprecated.
+Deprecated. `true` Creates a link to the document. Used only for Domino backends.
 
 <a name="column-itemName" href="API#wiki-column-itemName">#</a> <b>itemName</b>
 
