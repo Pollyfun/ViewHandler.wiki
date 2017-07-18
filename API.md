@@ -56,7 +56,13 @@ UNDER CONSTRUCTION !! 👍
   * <a href="#wiki-autosizeColumns">autosizeColumns</a>
   * <a href="#wiki-getColumnIndex">getColumnIndex</a>
 
- 
+* <a href="#wiki-header-column-config">**Column config**</a>
+  * <a href="#wiki-column-title">title</a>
+  * <a href="#wiki-column-type">type</a>
+
+
+
+
 
 
 # <a name="header-constructor" href="API#wiki-header-constructor">#</a> Constructor
@@ -357,3 +363,79 @@ $('.newSelection');
 > `rowsArray` - An array of row numbers.
 
 
+<a name="columnConfig" href="API#wiki-headercolumnConfig">#</a> <b>columnConfig</b>
+
+--- fill in info ---
+
+# <a name="header-column-config" href="API#wiki-header-column-config">#</a> Column config
+
+Example usage, taken from [the basic ViewHandler example](http://mleibman.github.com/SlickGrid/examples/example1-simple.html):
+
+```javascript
+  viewConfig.addColumns([
+    { title: 'country', type: COLUMN.DROPDOWN_MULTIPLE },
+    { title: 'formating', type: COLUMN.DROPDOWN },
+    { title: 'duration', numSort: true },
+    { title: 'startdate', altSort: true }
+  ]);
+```
+
+<a name="column-title" href="API#wiki-column-title">#</a> <b>title</b>
+
+--- fill in info ---
+
+<a name="column-type" href="API#wiki-column-type">#</a> <b>type</b>
+
+--- fill in info ---
+
+<a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
+
+--- fill in info ---
+
+<a name="column-width" href="API#wiki-column-width">#</a> <b>width</b>
+
+--- fill in info ---
+
+<a name="column-numSort" href="API#wiki-column-numSort">#</a> <b>numSort</b>
+
+--- fill in info ---
+
+<a name="column-totals" href="API#wiki-column-totals">#</a> <b>totals</b>
+
+--- fill in info ---
+
+<a name="column-sortDescending" href="API#wiki-column-sortDescending">#</a> <b>sortDescending</b>
+
+--- fill in info ---
+
+<a name="column-altSort" href="API#wiki-column-altSort">#</a> <b>altSort</b>
+
+--- fill in info ---
+
+<a name="column-altFilter" href="API#wiki-column-altFilter">#</a> <b>altFilter</b>
+
+--- fill in info ---
+
+<a name="column-search" href="API#wiki-column-search">#</a> <b>search</b>
+
+--- fill in info ---
+
+<a name="column-link" href="API#wiki-column-link">#</a> <b>link</b>
+
+--- fill in info ---
+
+<a name="column-tag" href="API#wiki-column-tag">#</a> <b>tag</b>
+
+--- fill in info ---
+
+<a name="column-flag1" href="API#wiki-column-flag1">#</a> <b>flag1</b>
+
+--- fill in info ---
+
+<a name="column-flag2" href="API#wiki-column-flag2">#</a> <b>flag2</b>
+
+--- fill in info ---
+
+<a name="column-itemName" href="API#wiki-column-itemName">#</a> <b>itemName</b>
+
+--- fill in info ---
