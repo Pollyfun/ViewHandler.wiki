@@ -395,17 +395,26 @@ Example usage, taken from [the basic ViewHandler example](http://mleibman.github
 <a name="column-title" href="API#wiki-column-title">#</a> <b>title</b>
 
 A unique string identifier for the column. This is required if the column is going to be configured in any way.
-When using a Domino backend, this values must match the column title of the view.
+When using a Domino backend, this value must match the column title of the view.
 
 <a name="column-type" href="API#wiki-column-type">#</a> <b>type</b>
 
 Determines how the column is to be used. The following values are supported:
-COLUMN.LABEL - A label is shown for the column (this is the default type). 
-COLUMN.HIDDEN - The column is hidden.
-COLUMN.TEXT_SEARCH - Not yet implemented.
-COLUMN.DROPDOWN = A dropdown filter with single selection.
-COLUMN.DROPDOWN_MULTIPLE - A dropdown filter with multiple selection.
-COLUMN.CLASSES - A hidden column. The value in the cell is added as classes to the DOM ul-row. Used for css.
+>`COLUMN.LABEL` - A label is shown for the column (this is the default type). 
+>
+>`COLUMN.HIDDEN` - The column is hidden.
+>
+>`COLUMN.TEXT_SEARCH` - Not yet implemented.
+>
+>`COLUMN.DROPDOWN` - A dropdown filter with single selection.
+>
+>`COLUMN.DROPDOWN_MULTIPLE ` - A dropdown filter with multiple selection.
+>
+>`COLUMN.DROPDOWN` - A hidden column. The value in the cell is added as classes to the DOM ul-row. Used for css.
+
+
+
+
 
 <a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
 
