@@ -1,5 +1,9 @@
 **Getting started**
 * [Installation](https://github.com/Pollyfun/ViewHandler/wiki/Installation)
+* [Hello world](https://github.com/Pollyfun/ViewHandler/wiki/Hello-world)
+
+**Configuration**
+* [Column config](https://github.com/Pollyfun/ViewHandler/wiki/Column-config)
 
 **Feature examples**
 * [Demo](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
