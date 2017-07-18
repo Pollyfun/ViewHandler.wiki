@@ -16,11 +16,6 @@
   * <a href="#wiki-column-link">link</a>
   * <a href="#wiki-column-itemName">itemName</a>
 
-
-<a name="columnConfig" href="API#wiki-headercolumnConfig">#</a> <b>columnConfig</b>
-
---- fill in info ---
-
 # <a name="header-column-config" href="API#wiki-header-column-config">#</a> Column config
 
 Example usage:
