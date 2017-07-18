@@ -60,21 +60,18 @@ UNDER CONSTRUCTION !! 👍
   * <a href="#wiki-column-title">title</a>
   * <a href="#wiki-column-type">type</a>
   * <a href="#wiki-column-width">width</a>
-
   * <a href="#wiki-column-totals">totals</a>
   * <a href="#wiki-column-sort">sort</a>
   * <a href="#wiki-column-numSort">numSort</a>
   * <a href="#wiki-column-sortDescending">sortDescending</a>
-
   * <a href="#wiki-column-altSort">altSort</a>
   * <a href="#wiki-column-altFilter">altFilter</a>
   * <a href="#wiki-column-search">search</a>
-  * <a href="#wiki-column-link">link</a>
   * <a href="#wiki-column-lngkey">lngkey</a>
-
   * <a href="#wiki-column-flag1">flag1</a>
   * <a href="#wiki-column-flag2">flag2</a>
   * <a href="#wiki-column-tag">tag</a>
+  * <a href="#wiki-column-link">link</a>
   * <a href="#wiki-column-itemName">itemName</a>
 
 
@@ -439,7 +436,7 @@ When using a Domino backend, the width of the columns are automatically extracte
 
 <a name="column-altSort" href="API#wiki-column-altSort">#</a> <b>altSort</b>
 
-`true` Sorting a column on a different value than what's shown. This values must be present in the cell data.
+`true` Sorting a column on a different value than what's shown. This value must be present in the cell data.
 
 <a name="column-altFilter" href="API#wiki-column-altFilter">#</a> <b>altFilter</b>
 
@@ -447,17 +444,11 @@ When using a Domino backend, the width of the columns are automatically extracte
 
 <a name="column-search" href="API#wiki-column-search">#</a> <b>search</b>
 
---- fill in info ---
-
-<a name="column-link" href="API#wiki-column-link">#</a> <b>link</b>
-
---- fill in info ---
+`true` Can be used when the type is `COLUMN.DROPDOWN`. Creates a input field for text searches at the top of the dropdown filter when it's open.
 
 <a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
 
-`A string value.` Can be used for custom localization logic (not built-in).
-
-
+A string value. Can be used for custom localization logic (not built-in).
 
 <a name="column-flag1" href="API#wiki-column-flag1">#</a> <b>flag1</b>
 
@@ -470,6 +461,10 @@ Optional setting to be used as desired.
 <a name="column-tag" href="API#wiki-column-tag">#</a> <b>tag</b>
 
 Optional setting to be used as desired. Deprecated.
+
+<a name="column-link" href="API#wiki-column-link">#</a> <b>link</b>
+
+`true` Creates a link to the document. Used only for Domino backends. Deprecated.
 
 <a name="column-itemName" href="API#wiki-column-itemName">#</a> <b>itemName</b>
 
