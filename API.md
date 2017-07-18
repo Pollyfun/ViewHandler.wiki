@@ -59,7 +59,19 @@ UNDER CONSTRUCTION !! 👍
 * <a href="#wiki-header-column-config">**Column config**</a>
   * <a href="#wiki-column-title">title</a>
   * <a href="#wiki-column-type">type</a>
-
+  * <a href="#wiki-column-lngkey">lngkey</a>
+  * <a href="#wiki-column-width">width</a>
+  * <a href="#wiki-column-numSort">numSort</a>
+  * <a href="#wiki-column-totals">totals</a>
+  * <a href="#wiki-column-sortDescending">sortDescending</a>
+  * <a href="#wiki-column-altSort">altSort</a>
+  * <a href="#wiki-column-altFilter">altFilter</a>
+  * <a href="#wiki-column-search">search</a>
+  * <a href="#wiki-column-link">link</a>
+  * <a href="#wiki-column-tag">tag</a>
+  * <a href="#wiki-column-flag1">flag1</a>
+  * <a href="#wiki-column-flag2">flag2</a>
+  * <a href="#wiki-column-itemName">itemName</a>
 
 
 
