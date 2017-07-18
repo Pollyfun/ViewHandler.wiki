@@ -412,6 +412,7 @@ Determines how the column is to be used. The following values are supported:
 >`COLUMN.DROPDOWN_MULTIPLE ` - A dropdown filter with multiple selection.
 >
 >`COLUMN.CLASSES` - A hidden column. The value in the cell is added as classes to the DOM ul-row. Used for css.
+
 <br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.LabelHidden/Example.html)
 
 <a name="column-width" href="API#wiki-column-width">#</a> <b>width</b>
