@@ -427,17 +427,21 @@ When using a Domino backend, the width of the columns are automatically extracte
 
 <a name="column-totals" href="API#wiki-column-totals">#</a> <b>totals</b>
 
---- fill in info ---
+`true` Creates a totals row at the bottom of the grid. The content of the visible cells of the column are summarized.
+
+<a name="column-sort" href="API#wiki-column-sort">#</a> <b>sort</b>
+
+`true` Makes this the default sort column.
 
 <a name="column-numSort" href="API#wiki-column-numSort">#</a> <b>numSort</b>
 
---- fill in info ---
-
-
+`true` Use numerical sorting.
 
 <a name="column-sortDescending" href="API#wiki-column-sortDescending">#</a> <b>sortDescending</b>
 
---- fill in info ---
+`true` Sort this column descending by default.
+
+
 
 <a name="column-altSort" href="API#wiki-column-altSort">#</a> <b>altSort</b>
 
