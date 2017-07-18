@@ -4,6 +4,7 @@
 
 **Configuration**
 * [Column config](https://github.com/Pollyfun/ViewHandler/wiki/Column-config)
+* [Domino](https://github.com/Pollyfun/ViewHandler/wiki/Domino)
 
 **Feature examples**
 * [Demo](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
