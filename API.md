@@ -421,17 +421,13 @@ Determines how the column is to be used. The following values are supported:
 The width of the column in pixels. When it's not defined, a default column width of 100px is used.
 When using a Domino backend, the width of the columns are automatically extracted from the view and used.
 
-
-
--
-
 <a name="column-totals" href="API#wiki-column-totals">#</a> <b>totals</b>
 
 `true` Creates a totals row at the bottom of the grid. The content of the visible cells of the column are summarized.
 
 <a name="column-sort" href="API#wiki-column-sort">#</a> <b>sort</b>
 
-`true` Makes this the default sort column.
+`true` Make this the default sort column.
 
 <a name="column-numSort" href="API#wiki-column-numSort">#</a> <b>numSort</b>
 
@@ -441,15 +437,13 @@ When using a Domino backend, the width of the columns are automatically extracte
 
 `true` Sort this column descending by default.
 
-
-
 <a name="column-altSort" href="API#wiki-column-altSort">#</a> <b>altSort</b>
 
---- fill in info ---
+`true` Sorting a column on a different value than what's shown. This values must be present in the cell data.
 
 <a name="column-altFilter" href="API#wiki-column-altFilter">#</a> <b>altFilter</b>
 
---- fill in info ---
+`true` For alternative sorting of entries in a dropdown filter.
 
 <a name="column-search" href="API#wiki-column-search">#</a> <b>search</b>
 
@@ -461,7 +455,7 @@ When using a Domino backend, the width of the columns are automatically extracte
 
 <a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
 
---- fill in info --
+`A string value.` Can be used for custom localization logic (not built-in).
 
 
 
