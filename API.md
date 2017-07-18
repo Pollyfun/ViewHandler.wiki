@@ -412,18 +412,19 @@ Determines how the column is to be used. The following values are supported:
 >`COLUMN.DROPDOWN_MULTIPLE ` - A dropdown filter with multiple selection.
 >
 >`COLUMN.CLASSES` - A hidden column. The value in the cell is added as classes to the DOM ul-row. Used for css.
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.LabelHidden/Example.html)
 
 <a name="column-width" href="API#wiki-column-width">#</a> <b>width</b>
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.LabelHidden/Example.html)
+
 
 The width of the column in pixels. When it's not defined, a default column width of 100px is used.
 When using a Domino backend, the width of the columns are automatically extracted from the view and used.
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.ColumnWidth/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.ColumnWidth/Example.html)
 
 <a name="column-totals" href="API#wiki-column-totals">#</a> <b>totals</b>
 
 `true` Creates a totals row at the bottom of the grid. The content of the visible cells of the column are summarized.
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
 <a name="column-sort" href="API#wiki-column-sort">#</a> <b>sort</b>
 
