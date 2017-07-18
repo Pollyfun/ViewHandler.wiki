@@ -445,6 +445,7 @@ When using a Domino backend, the width of the columns are automatically extracte
 <a name="column-search" href="API#wiki-column-search">#</a> <b>search</b>
 
 `true` Can be used when the type is `COLUMN.DROPDOWN`. Creates a input field for text searches at the top of the dropdown filter when it's open.
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
 
 <a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
 
