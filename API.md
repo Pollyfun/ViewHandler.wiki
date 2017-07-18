@@ -59,18 +59,22 @@ UNDER CONSTRUCTION !! 👍
 * <a href="#wiki-header-column-config">**Column config**</a>
   * <a href="#wiki-column-title">title</a>
   * <a href="#wiki-column-type">type</a>
-  * <a href="#wiki-column-lngkey">lngkey</a>
   * <a href="#wiki-column-width">width</a>
-  * <a href="#wiki-column-numSort">numSort</a>
+
   * <a href="#wiki-column-totals">totals</a>
+  * <a href="#wiki-column-sort">sort</a>
+  * <a href="#wiki-column-numSort">numSort</a>
   * <a href="#wiki-column-sortDescending">sortDescending</a>
+
   * <a href="#wiki-column-altSort">altSort</a>
   * <a href="#wiki-column-altFilter">altFilter</a>
   * <a href="#wiki-column-search">search</a>
   * <a href="#wiki-column-link">link</a>
-  * <a href="#wiki-column-tag">tag</a>
+  * <a href="#wiki-column-lngkey">lngkey</a>
+
   * <a href="#wiki-column-flag1">flag1</a>
   * <a href="#wiki-column-flag2">flag2</a>
+  * <a href="#wiki-column-tag">tag</a>
   * <a href="#wiki-column-itemName">itemName</a>
 
 
@@ -402,7 +406,7 @@ When using a Domino backend, this value must match the column title of the view.
 Determines how the column is to be used. The following values are supported:
 >`COLUMN.LABEL` - A label is shown for the column (this is the default type). 
 >
->`COLUMN.HIDDEN` - The column is hidden.
+>`COLUMN.HIDDEN` - A hidden column.
 >
 >`COLUMN.TEXT_SEARCH` - Not yet implemented.
 >
@@ -410,17 +414,18 @@ Determines how the column is to be used. The following values are supported:
 >
 >`COLUMN.DROPDOWN_MULTIPLE ` - A dropdown filter with multiple selection.
 >
->`COLUMN.DROPDOWN` - A hidden column. The value in the cell is added as classes to the DOM ul-row. Used for css.
-
-
-
-
-
-<a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
-
---- fill in info ---
+>`COLUMN.CLASSES` - A hidden column. The value in the cell is added as classes to the DOM ul-row. Used for css.
 
 <a name="column-width" href="API#wiki-column-width">#</a> <b>width</b>
+
+The width of the column in pixels. When it's not defined, a default column width of 100px is used.
+When using a Domino backend, the width of the columns are automatically extracted from the view and used.
+
+
+
+-
+
+<a name="column-totals" href="API#wiki-column-totals">#</a> <b>totals</b>
 
 --- fill in info ---
 
@@ -428,9 +433,7 @@ Determines how the column is to be used. The following values are supported:
 
 --- fill in info ---
 
-<a name="column-totals" href="API#wiki-column-totals">#</a> <b>totals</b>
 
---- fill in info ---
 
 <a name="column-sortDescending" href="API#wiki-column-sortDescending">#</a> <b>sortDescending</b>
 
@@ -452,18 +455,24 @@ Determines how the column is to be used. The following values are supported:
 
 --- fill in info ---
 
-<a name="column-tag" href="API#wiki-column-tag">#</a> <b>tag</b>
+<a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
 
---- fill in info ---
+--- fill in info --
+
+
 
 <a name="column-flag1" href="API#wiki-column-flag1">#</a> <b>flag1</b>
 
---- fill in info ---
+Optional setting to be used as desired.
 
 <a name="column-flag2" href="API#wiki-column-flag2">#</a> <b>flag2</b>
 
---- fill in info ---
+Optional setting to be used as desired.
+
+<a name="column-tag" href="API#wiki-column-tag">#</a> <b>tag</b>
+
+Optional setting to be used as desired. Deprecated.
 
 <a name="column-itemName" href="API#wiki-column-itemName">#</a> <b>itemName</b>
 
---- fill in info ---
+Deprecated.
