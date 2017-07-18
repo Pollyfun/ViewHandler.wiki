@@ -1,4 +1,3 @@
-## Hello world
 Include one of the interface files on the page.
 ```javascript
 <script src="../../../Scripts/Interface/local.js"></script>
