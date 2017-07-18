@@ -412,7 +412,7 @@ Determines how the column is to be used. The following values are supported:
 >`COLUMN.DROPDOWN_MULTIPLE ` - A dropdown filter with multiple selection.
 >
 >`COLUMN.CLASSES` - A hidden column. The value in the cell is added as classes to the DOM ul-row. Used for css.
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.LabelHidden/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.LabelHidden/Example.html)
 
 <a name="column-width" href="API#wiki-column-width">#</a> <b>width</b>
 
@@ -429,37 +429,37 @@ When using a Domino backend, the width of the columns are automatically extracte
 <a name="column-sort" href="API#wiki-column-sort">#</a> <b>sort</b>
 
 `true` Make this the default sort column.
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.InitialSort/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.InitialSort/Example.html)
 
 <a name="column-numSort" href="API#wiki-column-numSort">#</a> <b>numSort</b>
 
 `true` Use numerical sorting.
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.NumericSort/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.NumericSort/Example.html)
 
 <a name="column-sortDescending" href="API#wiki-column-sortDescending">#</a> <b>sortDescending</b>
 
 `true` Sort this column descending by default.
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.DescendingSort/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.DescendingSort/Example.html)
 
 <a name="column-altSort" href="API#wiki-column-altSort">#</a> <b>altSort</b>
 
 `true` Sorting a column on a different value than what's shown. This value must be present in the cell data.
-* [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.AltColumnSort/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.AltColumnSort/Example.html)
 
 <a name="column-altFilter" href="API#wiki-column-altFilter">#</a> <b>altFilter</b>
 
 `true` For alternative sorting of entries in a dropdown filter.
-* [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Dropdown.AltSort/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Dropdown.AltSort/Example.html)
 
 <a name="column-search" href="API#wiki-column-search">#</a> <b>search</b>
 
 `true` Can be used when the type is `COLUMN.DROPDOWN`. Creates a input field for text searches at the top of the dropdown filter when it's open.
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
 
 <a name="column-lngkey" href="API#wiki-column-lngkey">#</a> <b>lngkey</b>
 
 A string value. Can be used for custom localization logic (not built-in).
-[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Localization/Example.html)
+<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Localization/Example.html)
 
 <a name="column-flag1" href="API#wiki-column-flag1">#</a> <b>flag1</b>
 
