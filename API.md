@@ -382,7 +382,7 @@ $('.newSelection');
 
 # <a name="header-column-config" href="API#wiki-header-column-config">#</a> Column config
 
-Example usage, taken from [the basic ViewHandler example](http://mleibman.github.com/SlickGrid/examples/example1-simple.html):
+Example usage:
 
 ```javascript
   viewConfig.addColumns([
