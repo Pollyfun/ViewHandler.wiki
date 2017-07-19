@@ -5,6 +5,7 @@
 * [Hello world](https://github.com/Pollyfun/ViewHandler/wiki/Hello-world)
 
 **Configuration**
+* [View config](https://github.com/Pollyfun/ViewHandler/wiki/View-config)
 * [Column config](https://github.com/Pollyfun/ViewHandler/wiki/Column-config)
 * [Domino](https://github.com/Pollyfun/ViewHandler/wiki/Domino)
 
