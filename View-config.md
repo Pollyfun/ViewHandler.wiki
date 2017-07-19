@@ -11,11 +11,11 @@
 <a name="callback-convertDisplayValue" href="API#wiki-callback-convertDisplayValue">#</a><b>convertDisplayValue</b>(<i>columnInfo, cfgValues, optUnid</i>)
 
 ```javascript
-  viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
-    if (columnInfo.getTitle() === 'startdate') {
-      return cfgValues.display.toUpperCase();
-    }
+viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
+  if (columnInfo.getTitle() === 'startdate') {
+    return cfgValues.display.toUpperCase();
   }
+}
 ```  
 `columnInfo` A columnInfo object. Use getTitle() for matching.<br>
 `cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
@@ -25,23 +25,20 @@
   <a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i></i>)
 
 ```javascript
-  viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterText, selected) {
-         var columnInfo = dropFilter.getColumnInfo();
-         var overrideText = filterValue;
-
-         //console.log("..filterValue: " + filterValue + "  filterText: " + filterText);
-         if (columnInfo.getTitle() === 'startdate') {
-
-            if (filterValue === '12' || filterValue === '01' || filterValue === '02')
-               return 'Winter: ' + filterText;
-            else if (filterValue === '03' || filterValue === '04' || filterValue === '05')
-               return 'Spring: ' + filterText;
-            else if (filterValue === '06' || filterValue === '07' || filterValue === '08')
-               return 'Summer: ' + filterText;
-            else if (filterValue === '09' || filterValue === '10' || filterValue === '11')
-               return 'Autumn: ' + filterText;
-         }
-      };
+viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterText, selected) {
+  var columnInfo = dropFilter.getColumnInfo();
+  var overrideText = filterValue;
+  if (columnInfo.getTitle() === 'startdate') {
+    if (filterValue === '12' || filterValue === '01' || filterValue === '02')
+      return 'Winter: ' + filterText;
+    else if (filterValue === '03' || filterValue === '04' || filterValue === '05')
+      return 'Spring: ' + filterText;
+    else if (filterValue === '06' || filterValue === '07' || filterValue === '08')
+      return 'Summer: ' + filterText;
+    else if (filterValue === '09' || filterValue === '10' || filterValue === '11')
+      return 'Autumn: ' + filterText;
+  }
+};
 ```  
 `columnInfo` A columnInfo object. Use getTitle() for matching.<br>
 `cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
