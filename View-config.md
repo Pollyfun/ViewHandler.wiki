@@ -25,7 +25,23 @@
   <a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i></i>)
 
 ```javascript
+  viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterText, selected) {
+         var columnInfo = dropFilter.getColumnInfo();
+         var overrideText = filterValue;
 
+         //console.log("..filterValue: " + filterValue + "  filterText: " + filterText);
+         if (columnInfo.getTitle() === 'startdate') {
+
+            if (filterValue === '12' || filterValue === '01' || filterValue === '02')
+               return 'Winter: ' + filterText;
+            else if (filterValue === '03' || filterValue === '04' || filterValue === '05')
+               return 'Spring: ' + filterText;
+            else if (filterValue === '06' || filterValue === '07' || filterValue === '08')
+               return 'Summer: ' + filterText;
+            else if (filterValue === '09' || filterValue === '10' || filterValue === '11')
+               return 'Autumn: ' + filterText;
+         }
+      };
 ```  
 `columnInfo` A columnInfo object. Use getTitle() for matching.<br>
 `cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
@@ -64,5 +80,10 @@
 
   <a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> ViewHandler.<b>refreshBackgroundRows</b>(<i></i>)
 
-`true` FILLININFO.
-<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
+```javascript
+
+```  
+`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
+`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
+`optUnid` Optional Domino-specific parameter.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
