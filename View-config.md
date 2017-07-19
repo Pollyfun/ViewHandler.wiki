@@ -41,12 +41,14 @@ viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterTe
 };
 ```
 `dropFilter` A dropFilter object. Use getColumnInfo().getTitle() for matching.<br>
-`filterValue` The (hidden) value of the entry.<br>
-`filterText` The display value of the entry. This is overridden here.<br>
+`filterValue` The value of the entry.<br>
+`filterText` The text of the entry. This is overridden here.<br>
 `selected` true if the entry is currently selected.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.OverrideFilterOption/Example.html)
 
-  <a name="callback-handleFilterOptions" href="API#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)
+<a name="callback-handleFilterOptions" href="API#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)
+Called after the dropdown entries have been created, but before they are rendered.
+Here manipulation can be done to the entries, even adding new entries or removing existing ones.
 // after the filter options has been filled in, but before the bootstrap filters are refreshed
 ```javascript
 viewConfig.handleFilterOptions= function (dropFilter) {
@@ -60,9 +62,9 @@ viewConfig.handleFilterOptions= function (dropFilter) {
   }
 }
 ```  
-`dropFilter` A columnInfo object. Use getTitle() for matching.<br>
+`dropFilter` A dropFilter object. Use getColumnInfo().getTitle() for matching.<br>
 
-  <a name="callback-overrideActiveFilterValue" href="API#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i>dropFilter, value</i>)
+<a name="callback-overrideActiveFilterValue" href="API#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i>dropFilter, value</i>)
 
 ```javascript
 viewConfig.overrideActiveFilterValue = function (dropFilter, value) {
@@ -74,11 +76,11 @@ viewConfig.overrideActiveFilterValue = function (dropFilter, value) {
   }
 };
 ```
-`dropFilter` A columnInfo object. Use getTitle() for matching.<br>
-`value` Contains the data for the cell (display, sort, filter values etc)<br>
+`dropFilter` A dropFilter object. Use getColumnInfo().getTitle() for matching.<br>
+`value` The text to be shown in the active filters panel. This is overridden here.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
 
-  <a name="callback-refreshSummary" href="API#wiki-callback-refreshSummary">#</a><b>refreshSummary</b>(<i></i>)
+<a name="callback-refreshSummary" href="API#wiki-callback-refreshSummary">#</a><b>refreshSummary</b>(<i></i>)
 
 ```javascript
 viewConfig.refreshSummary = function() {
@@ -97,7 +99,7 @@ viewConfig.refreshSummary = function() {
 ```
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Summary/Example.html)
 
-  <a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> ViewHandler.<b>refreshBackgroundRows</b>(<i></i>)
+<a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> ViewHandler.<b>refreshBackgroundRows</b>(<i></i>)
 
 ```javascript
 // return true if row backgrounds were handled
