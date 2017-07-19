@@ -47,16 +47,15 @@ viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterTe
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-handleFilterOptions" href="API#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)
-
-```javascript
 // after the filter options has been filled in, but before the bootstrap filters are refreshed
+```javascript
 viewConfig.handleFilterOptions= function (dropFilter) {
   var columnInfo = dropFilter.getColumnInfo();
   if (columnInfo.getTitle() === 'Produkt') {     
     var ctrl = dropFilter.getCtrl();
     for (var i = 0, l = ctrl.length; i < l; i++) { // loop entries
       var optionValue = ctrl.options[i].value;
-      ... do something ...
+      // do something
     }
   }
 }
