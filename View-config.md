@@ -7,7 +7,7 @@
   * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
 
   
-  <a name="convertDisplayValue" href="API#wiki-callback-convertDisplayValue">#</a> ViewHandler.<b>convertDisplayValue</b>(<i></i>)
+<a name="convertDisplayValue" href="API#wiki-callback-convertDisplayValue">#</a> ViewHandler.<b>convertDisplayValue</b>(<i></i>)
 
 `true` Creates a totals row at the bottom of the grid. The content of the visible cells of the column are summarized.
 <br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
