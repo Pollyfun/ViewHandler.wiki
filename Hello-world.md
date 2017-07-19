@@ -9,6 +9,8 @@ Create a div with a unique id (here "viewhandler" is used).
 Call createView() after the page has been loaded. It takes a configuration-object as input. It has two mandatory parameters.
 * containerId: the id of the div created above.
 * configName: the name of the configuration used for this grid.
+`containerId` the id of the div created above.
+`configName` the name of the configuration used for this grid.
 ```javascript
 document.addEventListener('DOMContentLoaded', function () {
   createView({ containerId: 'viewhandler', configName: 'Example.config' });
