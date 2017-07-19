@@ -20,4 +20,5 @@
 * [Unit tests](https://pollyfun.github.io/ViewHandler/ViewHandlerTester/TestResults-Online.html)
 
 **Misc**
+* [Dependencies](https://github.com/Pollyfun/ViewHandler/wiki/Dependencies)
 * [Roadmap](https://github.com/Pollyfun/ViewHandler/wiki/Roadmap)
