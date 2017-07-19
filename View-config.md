@@ -24,23 +24,43 @@
 
   <a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i></i>)
 
-`true` FILLININFO.
-<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
+```javascript
+
+```  
+`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
+`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
+`optUnid` Optional Domino-specific parameter.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-handleFilterOptions" href="API#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)
 
-`true` FILLININFO.
-<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
+```javascript
+
+```  
+`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
+`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
+`optUnid` Optional Domino-specific parameter.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-overrideActiveFilterValue" href="API#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i></i>)
 
-`true` FILLININFO.
-<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
+```javascript
+
+```  
+`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
+`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
+`optUnid` Optional Domino-specific parameter.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-refreshSummary" href="API#wiki-callback-refreshSummary">#</a><b>refreshSummary</b>(<i></i>)
 
-`true` FILLININFO.
-<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
+```javascript
+
+```  
+`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
+`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
+`optUnid` Optional Domino-specific parameter.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> ViewHandler.<b>refreshBackgroundRows</b>(<i></i>)
 
