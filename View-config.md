@@ -9,7 +9,7 @@
 # <a name="header-callbacks" href="API#wiki-header-callbacks">#</a> Callbacks
   
 <a name="callback-convertDisplayValue" href="API#wiki-callback-convertDisplayValue">#</a><b>convertDisplayValue</b>(<i>columnInfo, cfgValues, optUnid</i>)
-
+Used to override the display value in a cell. Returns the new value.
 ```javascript
 viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
   if (columnInfo.getTitle() === 'startdate') {
@@ -22,8 +22,8 @@ viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
 `optUnid` Optional Domino-specific parameter.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.OverrideDisplayValue/Example.html)
 
-  <a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i>dropFilter, filterValue, filterText, selected</i>)
-
+<a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i>dropFilter, filterValue, filterText, selected</i>)
+Used to override the visible value in a dropdown entry. Returns the new value.
 ```javascript
 viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterText, selected) {
   var columnInfo = dropFilter.getColumnInfo();
@@ -40,10 +40,10 @@ viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterTe
   }
 };
 ```
-`dropFilter` A columnInfo object. Use getTitle() for matching.<br>
-`filterValue` Contains the data for the cell (display, sort, filter values etc)<br>
-`filterText` Optional Domino-specific parameter.<br>
-`selected` Optional Domino-specific parameter.<br>
+`dropFilter` A dropFilter object. Use getColumnInfo().getTitle() for matching.<br>
+`filterValue` The (hidden) value of the entry.<br>
+`filterText` The display value of the entry. This is overridden here.<br>
+`selected` true if the entry is currently selected.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.OverrideFilterOption/Example.html)
 
   <a name="callback-handleFilterOptions" href="API#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)
