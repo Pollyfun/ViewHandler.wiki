@@ -42,3 +42,7 @@ function configureView(viewConfig) {
 }
 ```
 Domino examples can be seen [here](https://github.com/Pollyfun/ViewHandler/wiki/Examples---Domino).
+
+### Multiple datasources
+It's possible to retrieve data from several views using separate datasources. They can then be merged in the frontend using SQL before the grid is rendered.
+* [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/SQL.TwoDatasources/Example.html)
