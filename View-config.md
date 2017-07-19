@@ -22,7 +22,7 @@ viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
 `optUnid` Optional Domino-specific parameter.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
-  <a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i></i>)
+  <a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i>dropFilter, filterValue, filterText, selected</i>)
 
 ```javascript
 viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterText, selected) {
@@ -39,10 +39,11 @@ viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterTe
       return 'Autumn: ' + filterText;
   }
 };
-```  
-`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
-`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
-`optUnid` Optional Domino-specific parameter.<br>
+```
+`dropFilter` A columnInfo object. Use getTitle() for matching.<br>
+`filterValue` Contains the data for the cell (display, sort, filter values etc)<br>
+`filterText` Optional Domino-specific parameter.<br>
+`selected` Optional Domino-specific parameter.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-handleFilterOptions" href="API#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)
