@@ -63,32 +63,57 @@ viewConfig.handleFilterOptions= function (dropFilter) {
 `dropFilter` A columnInfo object. Use getTitle() for matching.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
-  <a name="callback-overrideActiveFilterValue" href="API#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i></i>)
+  <a name="callback-overrideActiveFilterValue" href="API#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i>dropFilter, value</i>)
 
 ```javascript
-
-```  
-`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
-`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
-`optUnid` Optional Domino-specific parameter.<br>
+viewConfig.overrideActiveFilterValue = function (dropFilter, value) {
+  if (dropFilter.getColumnInfo().getTitle() === 'startdate') {
+    if (value === null)
+      return value;
+    var columnInfo = dropFilter.getColumnInfo();
+    return getMonthFromNumber(value);
+  }
+};
+```
+`dropFilter` A columnInfo object. Use getTitle() for matching.<br>
+`value` Contains the data for the cell (display, sort, filter values etc)<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-refreshSummary" href="API#wiki-callback-refreshSummary">#</a><b>refreshSummary</b>(<i></i>)
 
 ```javascript
+viewConfig.refreshSummary = function() {
+  var viewConfig = ViewHandler.getViewConfig();
+  var qtyRows = viewConfig.qtyVisible;
+  $('#summaryRows').text(qtyRows);
 
-```  
-`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
-`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
-`optUnid` Optional Domino-specific parameter.<br>
+  var durationColumnTitle = ViewHandler.getColumnInfoFromTitle('duration').getTitle();
+  var sql = 'SELECT SUM(CAST([' + durationColumnTitle + '] AS NUMBER)) AS [' + durationColumnTitle + '] FROM ' + viewConfig.dataStores[0].alias;
+  if (viewConfig.where !== '')
+    sql += ' WHERE ' + viewConfig.where;
+  var queryResult = ViewHandler.query(sql);
+  var summaryDuration = queryResult[0][durationColumnTitle];
+  $('#summaryDuration').text(summaryDuration);
+}
+```
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> ViewHandler.<b>refreshBackgroundRows</b>(<i></i>)
 
 ```javascript
-
-```  
-`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
-`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
-`optUnid` Optional Domino-specific parameter.<br>
+// return true if row backgrounds were handled
+viewConfig.refreshBackgroundRows = function () {
+  var view = ViewHandler.getIframeDocument().defaultView || ViewHandler.getIframeDocument().parentWindow;
+  var docBody = ViewHandler.getIframeDocument().body;
+  $(docBody).find('#data-content ul.normal').removeClass('evengroup evenrow');
+      var lastDocId = '';
+      var useColor1 = false;
+      $(docBody).find('#data-content ul.normal').each(function () {
+         if (useColor1 == true)
+            $(this).addClass('evengroup');
+         useColor1 = !useColor1;   // alternate
+      });
+  return true;
+}
+```
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
