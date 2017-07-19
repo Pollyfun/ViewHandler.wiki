@@ -65,7 +65,7 @@ viewConfig.handleFilterOptions= function (dropFilter) {
 `dropFilter` A dropFilter object. Use getColumnInfo().getTitle() for matching.<br>
 
 <a name="callback-overrideActiveFilterValue" href="API#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i>dropFilter, value</i>)<br>
-
+Overrides the value to be shown in the panel with all currently active filters.
 ```javascript
 viewConfig.overrideActiveFilterValue = function (dropFilter, value) {
   if (dropFilter.getColumnInfo().getTitle() === 'startdate') {
@@ -81,7 +81,7 @@ viewConfig.overrideActiveFilterValue = function (dropFilter, value) {
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
 
 <a name="callback-refreshSummary" href="API#wiki-callback-refreshSummary">#</a><b>refreshSummary</b>(<i></i>)<br>
-
+Called after any filter has changed. Can be used to summarize rows in the active filters, and others things.
 ```javascript
 viewConfig.refreshSummary = function() {
   var viewConfig = ViewHandler.getViewConfig();
@@ -100,6 +100,7 @@ viewConfig.refreshSummary = function() {
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Summary/Example.html)
 
 <a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> <b>refreshBackgroundRows</b>(<i></i>)<br>
+Called after any filter has changed. Can be used to to change the background of the grid. In this case every second row get's the class 'evengroup' added. This can be used by the css to give even rows a different look than odd rows.
 
 ```javascript
 // return true if row backgrounds were handled
