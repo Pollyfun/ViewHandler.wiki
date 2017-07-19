@@ -9,9 +9,16 @@
   
 <a name="-callback-convertDisplayValue" href="API#wiki-callback-convertDisplayValue">#</a> ViewHandler.<b>convertDisplayValue</b>(<i>columnInfo, cfgValues, optUnid</i>)
 
-`columnInfo` FILLININFO.<br>
-`cfgValues` FILLININFO.<br>
-`optUnid` FILLININFO.<br>
+```javascript
+  viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
+    if (columnInfo.getTitle() === 'startdate') {
+      return cfgValues.display.toUpperCase();
+    }
+  }
+```  
+`columnInfo` A columnInfo object. Use getTitle() for matching.<br>
+`cfgValues` Contains the data for the cell (display, sort, filter values etc)<br>
+`optUnid` Optional Domino-specific parameter.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="-callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a> ViewHandler.<b>convertFilterOptionText</b>(<i></i>)
