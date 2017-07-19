@@ -9,10 +9,10 @@
   
 <a name="-callback-convertDisplayValue" href="API#wiki-callback-convertDisplayValue">#</a> ViewHandler.<b>convertDisplayValue</b>(<i>columnInfo, cfgValues, optUnid</i>)
 
-`columnInfo` FILLININFO.
-`cfgValues` FILLININFO.
-`optUnid` FILLININFO.
-<br>[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
+`columnInfo` FILLININFO.<br>
+`cfgValues` FILLININFO.<br>
+`optUnid` FILLININFO.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Totals/Example.html)
 
   <a name="-callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a> ViewHandler.<b>convertFilterOptionText</b>(<i></i>)
 
