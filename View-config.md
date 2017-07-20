@@ -6,9 +6,9 @@
   * <a href="#wiki-callback-refreshSummary">refreshSummary</a>
   * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
 
-# <a name="header-callbacks" href="API#wiki-header-callbacks">#</a> Callbacks
+# <a name="header-callbacks" href="View-config#wiki-header-callbacks">#</a> Callbacks
   
-<a name="callback-convertDisplayValue" href="API#wiki-callback-convertDisplayValue">#</a><b>convertDisplayValue</b>(<i>columnInfo, cfgValues, optUnid</i>)<br>
+<a name="callback-convertDisplayValue" href="View-config#wiki-callback-convertDisplayValue">#</a><b>convertDisplayValue</b>(<i>columnInfo, cfgValues, optUnid</i>)<br>
 Used to override the display value in a cell. Returns the new value.
 ```javascript
 viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
@@ -22,7 +22,7 @@ viewConfig.convertDisplayValue = function (columnInfo, cfgValues) {
 `optUnid` Optional Domino-specific parameter.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.OverrideDisplayValue/Example.html)
 
-<a name="callback-convertFilterOptionText" href="API#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i>dropFilter, filterValue, filterText, selected</i>)<br>
+<a name="callback-convertFilterOptionText" href="View-config#wiki-callback-convertFilterOptionText">#</a><b>convertFilterOptionText</b>(<i>dropFilter, filterValue, filterText, selected</i>)<br>
 Used to override the visible value in a dropdown entry. Returns the new value.
 ```javascript
 viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterText, selected) {
@@ -46,7 +46,7 @@ viewConfig.convertFilterOptionText = function (dropFilter, filterValue, filterTe
 `selected` true if the entry is currently selected.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.OverrideFilterOption/Example.html)
 
-<a name="callback-handleFilterOptions" href="API#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)<br>
+<a name="callback-handleFilterOptions" href="View-config#wiki-callback-handleFilterOptions">#</a><b>handleFilterOptions</b>(<i></i>)<br>
 Called after the dropdown entries have been created, but before they are rendered.
 Here manipulation can be done to the entries, even adding new entries or removing existing ones.
 // after the filter options has been filled in, but before the bootstrap filters are refreshed
@@ -64,7 +64,7 @@ viewConfig.handleFilterOptions= function (dropFilter) {
 ```  
 `dropFilter` A dropFilter object. Use getColumnInfo().getTitle() for matching.<br>
 
-<a name="callback-overrideActiveFilterValue" href="API#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i>dropFilter, value</i>)<br>
+<a name="callback-overrideActiveFilterValue" href="View-config#wiki-callback-overrideActiveFilterValue">#</a><b>overrideActiveFilterValue</b>(<i>dropFilter, value</i>)<br>
 Overrides the value to be shown in the panel with all currently active filters.
 ```javascript
 viewConfig.overrideActiveFilterValue = function (dropFilter, value) {
@@ -80,7 +80,7 @@ viewConfig.overrideActiveFilterValue = function (dropFilter, value) {
 `value` The text to be shown in the active filters panel. This is overridden here.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Demo/Example.html)
 
-<a name="callback-refreshSummary" href="API#wiki-callback-refreshSummary">#</a><b>refreshSummary</b>(<i></i>)<br>
+<a name="callback-refreshSummary" href="View-config#wiki-callback-refreshSummary">#</a><b>refreshSummary</b>(<i></i>)<br>
 Called after any filter has changed. Can be used to summarize rows in the active filters, and others things.
 ```javascript
 viewConfig.refreshSummary = function() {
@@ -99,7 +99,7 @@ viewConfig.refreshSummary = function() {
 ```
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Summary/Example.html)
 
-<a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> <b>refreshBackgroundRows</b>(<i></i>)<br>
+<a name="callback-refreshBackgroundRows" href="View-config#wiki-callback-refreshBackgroundRows">#</a> <b>refreshBackgroundRows</b>(<i></i>)<br>
 Called after any filter has changed. Can be used to to change the background of the grid.<br>
 In this case every second row get's the class 'evengroup' added. This can be used by the css to give even rows a different look than odd rows.
 
