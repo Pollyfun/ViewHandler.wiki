@@ -15,6 +15,7 @@ STUFF // category and alias are optional
 `url` text.<br>
 `category` text.<br>
 `alias` text.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromDatasource/Example.html)
 
 <a name="options-addData" href="View-config#wiki-options-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
 STUFF
@@ -22,6 +23,7 @@ STUFF
 ```
 `data` text.<br>
 `alias` text.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromData/Example.html)
 
 <a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
 For customizing the columns. For all settings see [Column config](https://github.com/Pollyfun/ViewHandler/wiki/Column-config).
@@ -30,7 +32,7 @@ viewConfig.addColumns([
   { title: 'country', type: COLUMN.DROPDOWN }
 ]);
 ```
-`columns` an array with columnConfig objects.<br>
+`columns` an array of column config objects.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Dropdown.Single/Example.html)
 
 <a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
