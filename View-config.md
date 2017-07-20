@@ -9,12 +9,12 @@
   
 # <a name="header-options" href="View-config#wiki-header-options">#</a> Options
 <a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
-STUFF // category and alias are optional
+Adding a datasource to be used for the grid.
 ```javascript
 ```
 `url` text.<br>
-`category` text.<br>
-`alias` text.<br>
+`category` Optional. Used for Domino backends to set the restricttocategory parameter.<br>
+`alias` Optional. The data will be stored in a storage with this name. Useful if more than one storage is used. If not set the alias 'data' is used.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromDatasource/Example.html)
 
 <a name="options-addData" href="View-config#wiki-options-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
@@ -34,7 +34,7 @@ var data = [
 viewConfig.addData(data);
 ```
 `data` data<br>
-`alias` the data will be stored in a storage of this name. Useful if more than storage is used. If not set the alias 'data' is used.<br>
+`alias` Optional. The data will be stored in a storage with this name. Useful if more than one storage is used. If not set the alias 'data' is used.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromData/Example.html)
 
 <a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
