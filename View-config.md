@@ -208,3 +208,47 @@ viewConfig.refreshBackgroundRows = function () {
   return true;
 }
 ```
+
+* <a href="#wiki-header-settings">**Settings**</a>
+  * <a href="#wiki-settings-configName">configName</a>
+  * <a href="#wiki-settings-initializing">initializing</a>
+  * <a href="#wiki-settings-skipSortArrows">skipSortArrows</a>
+  * <a href="#wiki-settings-where">where</a>
+  * <a href="#wiki-settings-orderBy">orderBy</a>
+  * <a href="#wiki-settings-createFullDOM">createFullDOM</a>
+
+<a name="settings-configName" href="View-config#wiki-settings-configName">#</a><b>configName</b>(<i></i>)<br>
+STUFF
+```javascript
+```
+`dbPath` text.<br>
+
+<a name="settings-initializing" href="View-config#wiki-settings-initializing">#</a><b>initializing</b>(<i></i>)<br>
+STUFF
+```javascript
+```
+`dbPath` text.<br>
+
+<a name="settings-skipSortArrows" href="View-config#wiki-settings-skipSortArrows">#</a><b>skipSortArrows</b>(<i></i>)<br>
+STUFF
+```javascript
+```
+`dbPath` text.<br>
+
+<a name="settings-where" href="View-config#wiki-settings-where">#</a><b>where</b>(<i></i>)<br>
+STUFF
+```javascript
+```
+`dbPath` text.<br>
+
+<a name="settings-orderBy" href="View-config#wiki-settings-orderBy">#</a><b>orderBy</b>(<i></i>)<br>
+STUFF
+```javascript
+```
+`dbPath` text.<br>
+
+<a name="settings-createFullDOM" href="View-config#wiki-settings-createFullDOM">#</a><b>createFullDOM</b>(<i></i>)<br>
+STUFF
+```javascript
+```
+`dbPath` text.<br>
