@@ -6,7 +6,15 @@
   * <a href="#wiki-options-addCss">addCss</a>
   * <a href="#wiki-options-setDbPath">setDbPath</a>
   * <a href="#wiki-options-getDbPath">getDbPath</a>
-  
+
+* <a href="#wiki-header-callbacks">**Callbacks**</a>
+  * <a href="#wiki-callback-convertDisplayValue">convertDisplayValue</a>
+  * <a href="#wiki-callback-convertFilterOptionText">convertFilterOptionText</a>
+  * <a href="#wiki-callback-handleFilterOptions">handleFilterOptions</a>
+  * <a href="#wiki-callback-overrideActiveFilterValue">overrideActiveFilterValue</a>
+  * <a href="#wiki-callback-refreshSummary">refreshSummary</a>
+  * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
+
 # <a name="header-options" href="View-config#wiki-header-options">#</a> Options
 <a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
 Adding a datasource to be used for the grid.
@@ -77,16 +85,6 @@ Retrieves the custom path.
 ```javascript
 viewConfig.setDbPath(); 
 ```
-
-
-
-* <a href="#wiki-header-callbacks">**Callbacks**</a>
-  * <a href="#wiki-callback-convertDisplayValue">convertDisplayValue</a>
-  * <a href="#wiki-callback-convertFilterOptionText">convertFilterOptionText</a>
-  * <a href="#wiki-callback-handleFilterOptions">handleFilterOptions</a>
-  * <a href="#wiki-callback-overrideActiveFilterValue">overrideActiveFilterValue</a>
-  * <a href="#wiki-callback-refreshSummary">refreshSummary</a>
-  * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
 
 # <a name="header-callbacks" href="View-config#wiki-header-callbacks">#</a> Callbacks
   
