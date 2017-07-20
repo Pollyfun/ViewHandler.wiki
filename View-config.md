@@ -1,24 +1,13 @@
 * <a href="#wiki-header-options">**Options**</a>
-  * <a href="#wiki-options-addColumns">addColumns</a>
-  * <a href="#wiki-options-addFilter">addFilter</a>
   * <a href="#wiki-options-addDataStore">addDataStore</a>
   * <a href="#wiki-options-addData">addData</a>
+  * <a href="#wiki-options-addColumns">addColumns</a>
+  * <a href="#wiki-options-addFilter">addFilter</a>
   * <a href="#wiki-options-addCss">addCss</a>
   * <a href="#wiki-options-setDbPath">setDbPath</a>
   * <a href="#wiki-options-getDbPath">getDbPath</a>
   
 # <a name="header-options" href="View-config#wiki-header-options">#</a> Options
-<a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
-STUFF
-```javascript
-```
-`columns` text.<br>
-<a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
-STUFF // filterValue can be a value or an array of values
-```javascript
-```
-`fieldName` text.<br>
-`filterValue` text.<br>
 <a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
 STUFF // category and alias are optional
 ```javascript
@@ -26,12 +15,30 @@ STUFF // category and alias are optional
 `url` text.<br>
 `category` text.<br>
 `alias` text.<br>
+
 <a name="options-addData" href="View-config#wiki-options-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
 STUFF
 ```javascript
 ```
 `data` text.<br>
 `alias` text.<br>
+
+<a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
+STUFF
+```javascript
+```
+`columns` text.<br>
+
+<a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
+Used on a column of type DROPDOWN or DROPDOWN_MULTIPLE to preselect some values in the filter.
+Preselect the drop
+```javascript
+viewConfig.addFilter('country', ['Canada', 'France']);
+viewConfig.addFilter('formating', 'red');
+```
+`fieldName` the title of the column.<br>
+`filterValue` a value or an array of values.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.CssRules/Example.html)
 
 <a name="options-addCss" href="View-config#wiki-options-addCss">#</a><b>addCss</b>(<i>css</i>)<br>
 Add a css file to be used with the grid.
