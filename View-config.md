@@ -32,11 +32,14 @@ STUFF
 ```
 `data` text.<br>
 `alias` text.<br>
+
 <a name="options-addCss" href="View-config#wiki-options-addCss">#</a><b>addCss</b>(<i>css</i>)<br>
-STUFF
+Add a css file to be used with the grid.
 ```javascript
+viewConfig.addCss('Examples/Wiki/Advanced.CssRules/Example.css');
 ```
-`css` text.<br>
+`css` the path to a css-file.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.CssRules/Example.html)
 
 <a name="options-setDbPath" href="View-config#wiki-options-setDbPath">#</a><b>setDbPath</b>(<i>dbPath</i>)<br>
 Saving a custom path. Can be used by the interface code (local.js/domino.js/etc) for anything that requires it (like excel-export).
