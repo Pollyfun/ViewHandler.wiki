@@ -1,3 +1,57 @@
+* <a href="#wiki-header-options">**Options**</a>
+  * <a href="#wiki-options-addColumns">addColumns</a>
+  * <a href="#wiki-options-addFilter">addFilter</a>
+  * <a href="#wiki-options-addDataStore">addDataStore</a>
+  * <a href="#wiki-options-addData">addData</a>
+  * <a href="#wiki-options-addCss">addCss</a>
+  * <a href="#wiki-options-setDbPath">setDbPath</a>
+  * <a href="#wiki-options-getDbPath">getDbPath</a>
+  
+# <a name="header-options" href="View-config#wiki-header-options">#</a> Options
+<a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a>
+STUFF
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a>
+STUFF
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a>
+STUFF
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-addData" href="View-config#wiki-options-addData">#</a>
+STUFF
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-addCss" href="View-config#wiki-options-addCss">#</a>
+STUFF
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-setDbPath" href="View-config#wiki-options-setDbPath">#</a>
+STUFF
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-getDbPath" href="View-config#wiki-options-getDbPath">#</a>
+STUFF
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+
+
 * <a href="#wiki-header-callbacks">**Callbacks**</a>
   * <a href="#wiki-callback-convertDisplayValue">convertDisplayValue</a>
   * <a href="#wiki-callback-convertFilterOptionText">convertFilterOptionText</a>
