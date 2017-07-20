@@ -18,11 +18,23 @@ STUFF // category and alias are optional
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromDatasource/Example.html)
 
 <a name="options-addData" href="View-config#wiki-options-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
-STUFF
+Adding json data to a storage.
 ```javascript
+var data = [
+{
+  "name": "Charity",
+  "country": "United States",
+  "startdate": "July"
+},
+{
+  "name": "Quincy",
+  "country": "United States",
+  "startdate": "April"
+}];
+viewConfig.addData(data);
 ```
-`data` text.<br>
-`alias` text.<br>
+`data` json-data<br>
+`alias` the data will be stored in a storage of this name. Useful if more than storage is used. If not set the alias 'data' is used.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromData/Example.html)
 
 <a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
