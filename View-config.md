@@ -6,14 +6,14 @@ function configureView(viewConfig) {
 }
 ```
 
-* <a href="#wiki-header-options">**Options**</a>
-  * <a href="#wiki-options-addDataStore">addDataStore</a>
-  * <a href="#wiki-options-addData">addData</a>
-  * <a href="#wiki-options-addColumns">addColumns</a>
-  * <a href="#wiki-options-addFilter">addFilter</a>
-  * <a href="#wiki-options-addCss">addCss</a>
-  * <a href="#wiki-options-setDbPath">setDbPath</a>
-  * <a href="#wiki-options-getDbPath">getDbPath</a>
+* <a href="#wiki-header-functions">**Functions**</a>
+  * <a href="#wiki-functions-addDataStore">addDataStore</a>
+  * <a href="#wiki-functions-addData">addData</a>
+  * <a href="#wiki-functions-addColumns">addColumns</a>
+  * <a href="#wiki-functions-addFilter">addFilter</a>
+  * <a href="#wiki-functions-addCss">addCss</a>
+  * <a href="#wiki-functions-setDbPath">setDbPath</a>
+  * <a href="#wiki-functions-getDbPath">getDbPath</a>
 
 * <a href="#wiki-header-callbacks">**Callbacks**</a>
   * <a href="#wiki-callback-convertDisplayValue">convertDisplayValue</a>
@@ -23,8 +23,8 @@ function configureView(viewConfig) {
   * <a href="#wiki-callback-refreshSummary">refreshSummary</a>
   * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
 
-# <a name="header-options" href="View-config#wiki-header-options">#</a> Options
-<a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
+# <a name="header-functions" href="View-config#wiki-header-functions">#</a> Functions
+<a name="functions-addDataStore" href="View-config#wiki-functions-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
 Adding a datasource to be used for the grid.
 ```javascript
 viewConfig.addDataStore('standard-data.json');
@@ -34,7 +34,7 @@ viewConfig.addDataStore('standard-data.json');
 `alias` Optional. The data will be stored in a storage with this name. Useful if more than one storage is used. If not set the alias 'data' is used.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromDatasource/Example.html)
 
-<a name="options-addData" href="View-config#wiki-options-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
+<a name="functions-addData" href="View-config#wiki-functions-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
 Adding data to a storage.
 ```javascript
 var data = [
@@ -54,7 +54,7 @@ viewConfig.addData(data);
 `alias` Optional. The data will be stored in a storage with this name. Useful if more than one storage is used. If not set the alias 'data' is used.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Basic.GridFromData/Example.html)
 
-<a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
+<a name="functions-addColumns" href="View-config#wiki-functions-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
 For customizing the columns. For all settings see [Column config](https://github.com/Pollyfun/ViewHandler/wiki/Column-config).
 ```javascript
 viewConfig.addColumns([
@@ -64,7 +64,7 @@ viewConfig.addColumns([
 `columns` an array of column config objects.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Dropdown.Single/Example.html)
 
-<a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
+<a name="functions-addFilter" href="View-config#wiki-functions-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
 Used on a column of type DROPDOWN or DROPDOWN_MULTIPLE to preselect some values in the filter.
 ```javascript
 viewConfig.addFilter('country', ['Canada', 'France']);
@@ -74,7 +74,7 @@ viewConfig.addFilter('formating', 'red');
 `filterValue` a value or an array of values.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.CssRules/Example.html)
 
-<a name="options-addCss" href="View-config#wiki-options-addCss">#</a><b>addCss</b>(<i>css</i>)<br>
+<a name="functions-addCss" href="View-config#wiki-functions-addCss">#</a><b>addCss</b>(<i>css</i>)<br>
 Add a css file to be used with the grid.
 ```javascript
 viewConfig.addCss('Examples/Wiki/Advanced.CssRules/Example.css');
@@ -82,14 +82,14 @@ viewConfig.addCss('Examples/Wiki/Advanced.CssRules/Example.css');
 `css` the path to a css-file.<br>
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.CssRules/Example.html)
 
-<a name="options-setDbPath" href="View-config#wiki-options-setDbPath">#</a><b>setDbPath</b>(<i>dbPath</i>)<br>
+<a name="functions-setDbPath" href="View-config#wiki-functions-setDbPath">#</a><b>setDbPath</b>(<i>dbPath</i>)<br>
 Saving a custom path. Can be used by the interface code (local.js/domino.js/etc) for anything that requires it (like excel-export).
 ```javascript
 viewConfig.setDbPath('some/file/path'); 
 ```
 `dbPath` a path.<br>
 
-<a name="options-getDbPath" href="View-config#wiki-options-getDbPath">#</a><b>getDbPath</b>(<i></i>)<br>
+<a name="functions-getDbPath" href="View-config#wiki-functions-getDbPath">#</a><b>getDbPath</b>(<i></i>)<br>
 Retrieves the custom path.
 ```javascript
 viewConfig.setDbPath(); 
