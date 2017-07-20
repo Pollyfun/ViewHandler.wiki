@@ -24,14 +24,17 @@ STUFF
 `alias` text.<br>
 
 <a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
-STUFF
+For customizing the columns. For all settings see [Column config](https://github.com/Pollyfun/ViewHandler/wiki/Column-config).
 ```javascript
+viewConfig.addColumns([
+  { title: 'country', type: COLUMN.DROPDOWN }
+]);
 ```
-`columns` text.<br>
+`columns` an array with columnConfig objects.<br>
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Dropdown.Single/Example.html)
 
 <a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
 Used on a column of type DROPDOWN or DROPDOWN_MULTIPLE to preselect some values in the filter.
-Preselect the drop
 ```javascript
 viewConfig.addFilter('country', ['Canada', 'France']);
 viewConfig.addFilter('formating', 'red');
