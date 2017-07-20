@@ -38,13 +38,15 @@ STUFF
 ```
 `css` text.<br>
 <a name="options-setDbPath" href="View-config#wiki-options-setDbPath">#</a><b>setDbPath</b>(<i>dbPath</i>)<br>
-STUFF
+Saving a custom path. Can be used by the interface code (local.js/domino.js/etc) for anything that requires it (like excel-export).
 ```javascript
+viewConfig.setDbPath('some/file/path'); 
 ```
 `dbPath` text.<br>
 <a name="options-getDbPath" href="View-config#wiki-options-getDbPath">#</a><b>getDbPath</b>(<i></i>)<br>
-STUFF
+Retrieves the custom path.
 ```javascript
+viewConfig.setDbPath(); 
 ```
 
 
