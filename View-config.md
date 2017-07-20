@@ -19,6 +19,7 @@
 <a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
 Adding a datasource to be used for the grid.
 ```javascript
+viewConfig.addDataStore('standard-data.json');
 ```
 `url` text.<br>
 `category` Optional. Used for Domino backends to set the restricttocategory parameter.<br>
