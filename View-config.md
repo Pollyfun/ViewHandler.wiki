@@ -12,44 +12,41 @@
 STUFF
 ```javascript
 ```
-`param` text.<br>
-`param` text.<br>
+`columns` text.<br>
 <a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
 STUFF // filterValue can be a value or an array of values
 ```javascript
 ```
-`param` text.<br>
-`param` text.<br>
+`fieldName` text.<br>
+`filterValue` text.<br>
 <a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
 STUFF // category and alias are optional
 ```javascript
 ```
-`param` text.<br>
-`param` text.<br>
+`url` text.<br>
+`category` text.<br>
+`alias` text.<br>
 <a name="options-addData" href="View-config#wiki-options-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
 STUFF
 ```javascript
 ```
-`param` text.<br>
-`param` text.<br>
+`data` text.<br>
+`alias` text.<br>
 <a name="options-addCss" href="View-config#wiki-options-addCss">#</a><b>addCss</b>(<i>css</i>)<br>
 STUFF
 ```javascript
 ```
-`param` text.<br>
-`param` text.<br>
+`css` text.<br>
 <a name="options-setDbPath" href="View-config#wiki-options-setDbPath">#</a><b>setDbPath</b>(<i>dbPath</i>)<br>
 STUFF
 ```javascript
 ```
-`param` text.<br>
-`param` text.<br>
+`dbPath` text.<br>
 <a name="options-getDbPath" href="View-config#wiki-options-getDbPath">#</a><b>getDbPath</b>(<i></i>)<br>
 STUFF
 ```javascript
 ```
-`param` text.<br>
-`param` text.<br>
+
 
 
 * <a href="#wiki-header-callbacks">**Callbacks**</a>
