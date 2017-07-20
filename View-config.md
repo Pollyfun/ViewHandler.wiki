@@ -100,7 +100,7 @@ viewConfig.refreshSummary = function() {
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Summary/Example.html)
 
 <a name="callback-refreshBackgroundRows" href="API#wiki-callback-refreshBackgroundRows">#</a> <b>refreshBackgroundRows</b>(<i></i>)<br>
-Called after any filter has changed. Can be used to to change the background of the grid.
+Called after any filter has changed. Can be used to to change the background of the grid.<br>
 In this case every second row get's the class 'evengroup' added. This can be used by the css to give even rows a different look than odd rows.
 
 ```javascript
