@@ -4,6 +4,7 @@ After a ViewHandler object has been created, it calls the configureView() callba
 function configureView(viewConfig) {
    // configure the grid here by setting options and callbacks on the viewConfig object
 }
+```
 
 * <a href="#wiki-header-options">**Options**</a>
   * <a href="#wiki-options-addDataStore">addDataStore</a>
