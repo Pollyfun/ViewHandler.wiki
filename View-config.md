@@ -8,43 +8,43 @@
   * <a href="#wiki-options-getDbPath">getDbPath</a>
   
 # <a name="header-options" href="View-config#wiki-header-options">#</a> Options
-<a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a>
+<a name="options-addColumns" href="View-config#wiki-options-addColumns">#</a><b>addColumns</b>(<i>columns</i>)<br>
 STUFF
 ```javascript
 ```
 `param` text.<br>
 `param` text.<br>
-<a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a>
+<a name="options-addFilter" href="View-config#wiki-options-addFilter">#</a><b>addFilter</b>(<i>fieldName, filterValue</i>)<br>
+STUFF // filterValue can be a value or an array of values
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
+STUFF // category and alias are optional
+```javascript
+```
+`param` text.<br>
+`param` text.<br>
+<a name="options-addData" href="View-config#wiki-options-addData">#</a><b>addData</b>(<i>data, alias</i>)<br>
 STUFF
 ```javascript
 ```
 `param` text.<br>
 `param` text.<br>
-<a name="options-addDataStore" href="View-config#wiki-options-addDataStore">#</a>
+<a name="options-addCss" href="View-config#wiki-options-addCss">#</a><b>addCss</b>(<i>css</i>)<br>
 STUFF
 ```javascript
 ```
 `param` text.<br>
 `param` text.<br>
-<a name="options-addData" href="View-config#wiki-options-addData">#</a>
+<a name="options-setDbPath" href="View-config#wiki-options-setDbPath">#</a><b>setDbPath</b>(<i>dbPath</i>)<br>
 STUFF
 ```javascript
 ```
 `param` text.<br>
 `param` text.<br>
-<a name="options-addCss" href="View-config#wiki-options-addCss">#</a>
-STUFF
-```javascript
-```
-`param` text.<br>
-`param` text.<br>
-<a name="options-setDbPath" href="View-config#wiki-options-setDbPath">#</a>
-STUFF
-```javascript
-```
-`param` text.<br>
-`param` text.<br>
-<a name="options-getDbPath" href="View-config#wiki-options-getDbPath">#</a>
+<a name="options-getDbPath" href="View-config#wiki-options-getDbPath">#</a><b>getDbPath</b>(<i></i>)<br>
 STUFF
 ```javascript
 ```
