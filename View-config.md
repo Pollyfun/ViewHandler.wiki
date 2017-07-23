@@ -224,6 +224,7 @@ When the data-retrieval is done with a sequence of calls to the backend, this fu
 ```javascript
 viewConfig.refreshProgress = function(qtyRows) {
   console.info(qtyRows + ' rows loaded')
+}
 ```
 
 <a name="callback-preprocessData" href="View-config#wiki-callback-preprocessData">#</a> <b>preprocessData</b>(<i></i>)<br>
