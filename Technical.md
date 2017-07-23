@@ -1,5 +1,6 @@
-..
+## Dataflow
 
+The internal dataflow of Viewhandler is documented [here](https://github.com/Pollyfun/ViewHandler/raw/master/ViewHandler/Docs/ViewHandler.odp). The file is made in LibreOffice Impress.
 
 ## Dependencies
 
