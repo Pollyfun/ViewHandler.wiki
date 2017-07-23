@@ -230,10 +230,10 @@ STUFF
 `dbPath` text.<br>
 
 <a name="settings-skipSortArrows" href="View-config#wiki-settings-skipSortArrows">#</a><b>skipSortArrows</b>(<i></i>)<br>
-STUFF
+Removes the column sort arrows.
 ```javascript
+viewConfig.skipSortArrows = true;
 ```
-`dbPath` text.<br>
 
 <a name="settings-where" href="View-config#wiki-settings-where">#</a><b>where</b>(<i></i>)<br>
 STUFF
@@ -248,7 +248,7 @@ STUFF
 `dbPath` text.<br>
 
 <a name="settings-createFullDOM" href="View-config#wiki-settings-createFullDOM">#</a><b>createFullDOM</b>(<i></i>)<br>
-STUFF
+Always all DOM rows immediately. Note that when theres hundreds or thousands of rows this can decrease performance substantially.
 ```javascript
+viewConfig.createFullDOM = true;
 ```
-`dbPath` text.<br>
