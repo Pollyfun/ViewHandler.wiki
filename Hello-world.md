@@ -1,4 +1,5 @@
-Include one of the interface files on the page.
+Create a html page.
+Include one of the interface files (local.js) on the page.
 ```javascript
 <script src="../../../Scripts/Interface/local.js"></script>
 ```
