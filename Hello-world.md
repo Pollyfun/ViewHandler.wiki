@@ -1,7 +1,8 @@
 Create a html page.
-Include one of the interface files (local.js) on the page.
+Include one of the interface files (local.js) and jQuery.
 ```javascript
 <script src="../../../Scripts/Interface/local.js"></script>
+<script src="../../../Scripts/External/jquery/1.12.4/jquery.min.js"></script>
 ```
 Create a div with a unique id (here "viewhandler" is used).
 ```javascript
