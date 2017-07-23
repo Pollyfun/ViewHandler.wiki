@@ -23,6 +23,14 @@ function configureView(viewConfig) {
   * <a href="#wiki-callback-refreshSummary">refreshSummary</a>
   * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
 
+* <a href="#wiki-header-settings">**Settings**</a>
+  * <a href="#wiki-settings-configName">configName</a>
+  * <a href="#wiki-settings-initializing">initializing</a>
+  * <a href="#wiki-settings-skipSortArrows">skipSortArrows</a>
+  * <a href="#wiki-settings-where">where</a>
+  * <a href="#wiki-settings-orderBy">orderBy</a>
+  * <a href="#wiki-settings-createFullDOM">createFullDOM</a>
+
 # <a name="header-functions" href="View-config#wiki-header-functions">#</a> Functions
 <a name="functions-addDataStore" href="View-config#wiki-functions-addDataStore">#</a><b>addDataStore</b>(<i>url, category, alias</i>)<br>
 Adding a datasource to be used for the grid.
@@ -209,45 +217,37 @@ viewConfig.refreshBackgroundRows = function () {
 }
 ```
 
-* <a href="#wiki-header-settings">**Settings**</a>
-  * <a href="#wiki-settings-configName">configName</a>
-  * <a href="#wiki-settings-initializing">initializing</a>
-  * <a href="#wiki-settings-skipSortArrows">skipSortArrows</a>
-  * <a href="#wiki-settings-where">where</a>
-  * <a href="#wiki-settings-orderBy">orderBy</a>
-  * <a href="#wiki-settings-createFullDOM">createFullDOM</a>
-
-<a name="settings-configName" href="View-config#wiki-settings-configName">#</a><b>configName</b>(<i></i>)<br>
+<a name="settings-configName" href="View-config#wiki-settings-configName">#</a><b>configName</b><br>
 STUFF
 ```javascript
 ```
 `dbPath` text.<br>
 
-<a name="settings-initializing" href="View-config#wiki-settings-initializing">#</a><b>initializing</b>(<i></i>)<br>
+<a name="settings-initializing" href="View-config#wiki-settings-initializing">#</a><b>initializing</b><br>
 STUFF
 ```javascript
 ```
 `dbPath` text.<br>
 
-<a name="settings-skipSortArrows" href="View-config#wiki-settings-skipSortArrows">#</a><b>skipSortArrows</b>(<i></i>)<br>
+<a name="settings-skipSortArrows" href="View-config#wiki-settings-skipSortArrows">#</a><b>skipSortArrows</b><br>
 Removes the column sort arrows.
 ```javascript
 viewConfig.skipSortArrows = true;
 ```
 
-<a name="settings-where" href="View-config#wiki-settings-where">#</a><b>where</b>(<i></i>)<br>
+<a name="settings-where" href="View-config#wiki-settings-where">#</a><b>where</b><br>
 Read only. Returns the current 'WHERE' clause used when generating the grid.
 ```javascript
 console.info(viewConfig.where);  // ie: ([country] = "Canada")
 ```
 
-<a name="settings-orderBy" href="View-config#wiki-settings-orderBy">#</a><b>orderBy</b>(<i></i>)<br>
+<a name="settings-orderBy" href="View-config#wiki-settings-orderBy">#</a><b>orderBy</b><br>
 Read only. Returns the current 'ORDER BY' clause used when generating the grid.
 ```javascript
 console.info(viewConfig.orderBy);  // ie: ORDER BY CASE WHEN [duration] = '' THEN '999999' ELSE [duration] END
 ```
 
-<a name="settings-createFullDOM" href="View-config#wiki-settings-createFullDOM">#</a><b>createFullDOM</b>(<i></i>)<br>
+<a name="settings-createFullDOM" href="View-config#wiki-settings-createFullDOM">#</a><b>createFullDOM</b><br>
 Create all DOM rows immediately. Note that when theres hundreds or thousands of rows this can decrease performance substantially.
 ```javascript
 viewConfig.createFullDOM = true;
