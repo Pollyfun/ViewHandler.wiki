@@ -232,7 +232,7 @@ STUFF
 `dbPath` text.<br>
 
 <a name="settings-skipSortArrows" href="View-config#wiki-settings-skipSortArrows">#</a><b>skipSortArrows</b><br>
-Removes the column sort arrows.
+Hides the column sort arrows.
 ```javascript
 viewConfig.skipSortArrows = true;
 ```
