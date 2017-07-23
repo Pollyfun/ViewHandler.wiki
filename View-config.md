@@ -26,7 +26,6 @@ function configureView(viewConfig) {
 
 * <a href="#wiki-header-settings">**Settings**</a>
   * <a href="#wiki-settings-configName">configName</a>
-  * <a href="#wiki-settings-initializing">initializing</a>
   * <a href="#wiki-settings-skipSortArrows">skipSortArrows</a>
   * <a href="#wiki-settings-where">where</a>
   * <a href="#wiki-settings-orderBy">orderBy</a>
@@ -234,16 +233,12 @@ viewConfig.preprocessData = function () {
 # <a name="header-settings" href="View-config#wiki-header-settings">#</a> Settings
 
 <a name="settings-configName" href="View-config#wiki-settings-configName">#</a><b>configName</b><br>
-STUFF
+Contains the configName of the grid. This is set from the createView() function. Used to match with the correct configuration.
 ```javascript
+function configureView(viewConfig) {
+  console.info(viewConfig.configName);  // ie: Example.config
+}
 ```
-`dbPath` text.<br>
-
-<a name="settings-initializing" href="View-config#wiki-settings-initializing">#</a><b>initializing</b><br>
-STUFF
-```javascript
-```
-`dbPath` text.<br>
 
 <a name="settings-skipSortArrows" href="View-config#wiki-settings-skipSortArrows">#</a><b>skipSortArrows</b><br>
 Hides the column sort arrows.
