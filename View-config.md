@@ -22,6 +22,7 @@ function configureView(viewConfig) {
   * <a href="#wiki-callback-overrideActiveFilterValue">overrideActiveFilterValue</a>
   * <a href="#wiki-callback-refreshSummary">refreshSummary</a>
   * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
+  * <a href="#wiki-callback-preprocessData">preprocessData</a>
 
 * <a href="#wiki-header-settings">**Settings**</a>
   * <a href="#wiki-settings-configName">configName</a>
@@ -216,6 +217,19 @@ viewConfig.refreshBackgroundRows = function () {
   return true;
 }
 ```
+
+<a name="callback-preprocessData" href="View-config#wiki-callback-preprocessData">#</a> <b>preprocessData</b>(<i></i>)<br>
+Called after the data from the datasources have been retrieved. Here SQL can be used for manipulating the data before it's used in the grid.
+```javascript
+// return true if row backgrounds were handled
+viewConfig.preprocessData = function () {
+  var columnInfoGroupBy = ViewHandler.getColumnInfoFromTitle('name');
+  var sql = ViewHandler.getSQLSelect();
+  sql += ' FROM ' + viewConfig.dataStores[0].alias + ' GROUP BY [' + columnInfoGroupBy.getTitle() + ']';
+  return sql;
+}
+```
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/SQL.Preprocessing/Example.html)
 
 # <a name="header-settings" href="View-config#wiki-header-settings">#</a> Settings
 
