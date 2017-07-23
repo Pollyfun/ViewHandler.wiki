@@ -24,6 +24,7 @@ function configureView(viewConfig) {
   * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
   * <a href="#wiki-callback-refreshProgress">refreshProgress</a>
   * <a href="#wiki-callback-preprocessData">preprocessData</a>
+  * <a href="#wiki-callback-translateWord">translateWord</a>
 
 * <a href="#wiki-header-settings">**Settings**</a>
   * <a href="#wiki-settings-configName">configName</a>
@@ -239,6 +240,29 @@ viewConfig.preprocessData = function () {
 }
 ```
 [Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/SQL.Preprocessing/Example.html)
+
+
+<a name="callback-translateWord" href="View-config#wiki-callback-translateWord">#</a> <b>translateWord</b>(<i></i>)<br>
+It receives a lngkey and returns the translation.
+```javascript
+viewConfig.translateWord = function(lngkey) {
+  switch (lngkey) {
+    case 'name':
+      return 'Name';
+    case 'country':
+      return 'Country';
+    case 'duration':
+      return 'Duration';
+    case 'formating':
+      return 'Formating';
+    case 'startdate':
+      return 'Start date';
+    default:
+      return '((' + lngkey + '))';
+  }
+}
+```
+[Example](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Localization/Example.html)
 
 # <a name="header-settings" href="View-config#wiki-header-settings">#</a> Settings
 
