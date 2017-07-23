@@ -217,6 +217,8 @@ viewConfig.refreshBackgroundRows = function () {
 }
 ```
 
+# <a name="header-settings" href="View-config#wiki-header-settings">#</a> Settings
+
 <a name="settings-configName" href="View-config#wiki-settings-configName">#</a><b>configName</b><br>
 STUFF
 ```javascript
