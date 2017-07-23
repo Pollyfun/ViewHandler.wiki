@@ -236,19 +236,19 @@ viewConfig.skipSortArrows = true;
 ```
 
 <a name="settings-where" href="View-config#wiki-settings-where">#</a><b>where</b>(<i></i>)<br>
-STUFF
+Read only. Returns the current 'WHERE' clause used when generating the grid.
 ```javascript
+console.info(viewConfig.where);  // ie: 
 ```
-`dbPath` text.<br>
 
 <a name="settings-orderBy" href="View-config#wiki-settings-orderBy">#</a><b>orderBy</b>(<i></i>)<br>
-STUFF
+Read only. Returns the current 'ORDER BY' clause used when generating the grid.
 ```javascript
+console.info(viewConfig.orderBy);  // ie: 
 ```
-`dbPath` text.<br>
 
 <a name="settings-createFullDOM" href="View-config#wiki-settings-createFullDOM">#</a><b>createFullDOM</b>(<i></i>)<br>
-Always all DOM rows immediately. Note that when theres hundreds or thousands of rows this can decrease performance substantially.
+Create all DOM rows immediately. Note that when theres hundreds or thousands of rows this can decrease performance substantially.
 ```javascript
 viewConfig.createFullDOM = true;
 ```
