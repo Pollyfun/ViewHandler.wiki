@@ -219,7 +219,7 @@ viewConfig.refreshBackgroundRows = function () {
 ```
 
 <a name="callback-preprocessData" href="View-config#wiki-callback-preprocessData">#</a> <b>preprocessData</b>(<i></i>)<br>
-Called after the data from the datasources have been retrieved. Here SQL can be used for manipulating the data before it's used in the grid.
+Called after the data from the datasources has been retrieved. Here SQL can be used to manipulate the data before it's used in the grid.
 ```javascript
 // return true if row backgrounds were handled
 viewConfig.preprocessData = function () {
