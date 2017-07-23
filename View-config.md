@@ -22,6 +22,7 @@ function configureView(viewConfig) {
   * <a href="#wiki-callback-overrideActiveFilterValue">overrideActiveFilterValue</a>
   * <a href="#wiki-callback-refreshSummary">refreshSummary</a>
   * <a href="#wiki-callback-refreshBackgroundRows">refreshBackgroundRows</a>
+  * <a href="#wiki-callback-refreshProgress">refreshProgress</a>
   * <a href="#wiki-callback-preprocessData">preprocessData</a>
 
 * <a href="#wiki-header-settings">**Settings**</a>
@@ -215,6 +216,14 @@ viewConfig.refreshBackgroundRows = function () {
       });
   return true;
 }
+```
+
+<a name="callback-refreshProgress" href="View-config#wiki-callback-refreshProgress">#</a> <b>refreshProgress</b>(<i></i>)<br>
+When the data-retrieval is done in a sequence of calls, this function is called after data chunk has been received. It can be used to show the progress to the user.
+
+```javascript
+viewConfig.refreshProgress = function(qtyRows) {
+  console.info(qtyRows + ' rows loaded')
 ```
 
 <a name="callback-preprocessData" href="View-config#wiki-callback-preprocessData">#</a> <b>preprocessData</b>(<i></i>)<br>
