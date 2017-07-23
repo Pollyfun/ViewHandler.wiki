@@ -219,7 +219,7 @@ viewConfig.refreshBackgroundRows = function () {
 ```
 
 <a name="callback-refreshProgress" href="View-config#wiki-callback-refreshProgress">#</a> <b>refreshProgress</b>(<i></i>)<br>
-When the data-retrieval is done in a sequence of calls, this function is called after data chunk has been received. It can be used to show the progress to the user.
+When the data-retrieval is done with a sequence of calls to the backend, this function is triggered after each data chunk has been received. It can be used to show the progress to the user.
 
 ```javascript
 viewConfig.refreshProgress = function(qtyRows) {
