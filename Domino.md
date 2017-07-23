@@ -4,7 +4,7 @@ Domino views can easily be shown in the ViewHandler grid.
 
 ### Flat view
 
-Follow the Hello world example. Then include the domino.js interface file on the page (instead of local.js)
+Follow the Hello world example. Then include the domino.js interface file on the page (instead of local.js). This file is used to simplify data retrieval from a Domino database.
 ```javascript
 <script src="../../../Scripts/Interface/domino.js"></script>
 ```
