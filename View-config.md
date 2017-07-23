@@ -238,13 +238,13 @@ viewConfig.skipSortArrows = true;
 <a name="settings-where" href="View-config#wiki-settings-where">#</a><b>where</b>(<i></i>)<br>
 Read only. Returns the current 'WHERE' clause used when generating the grid.
 ```javascript
-console.info(viewConfig.where);  // ie: 
+console.info(viewConfig.where);  // ie: ([country] = "Canada")
 ```
 
 <a name="settings-orderBy" href="View-config#wiki-settings-orderBy">#</a><b>orderBy</b>(<i></i>)<br>
 Read only. Returns the current 'ORDER BY' clause used when generating the grid.
 ```javascript
-console.info(viewConfig.orderBy);  // ie: 
+console.info(viewConfig.orderBy);  // ie: ORDER BY CASE WHEN [duration] = '' THEN '999999' ELSE [duration] END
 ```
 
 <a name="settings-createFullDOM" href="View-config#wiki-settings-createFullDOM">#</a><b>createFullDOM</b>(<i></i>)<br>
