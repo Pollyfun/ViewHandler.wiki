@@ -21,4 +21,6 @@
 
 **Misc**
 * [Dependencies](https://github.com/Pollyfun/ViewHandler/wiki/Dependencies)
+* [Technical](https://github.com/Pollyfun/ViewHandler/wiki/Technical)
+* [Credits](https://github.com/Pollyfun/ViewHandler/wiki/Credits)
 * [Roadmap](https://github.com/Pollyfun/ViewHandler/wiki/Roadmap)
