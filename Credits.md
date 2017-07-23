@@ -2,5 +2,5 @@ The original version of ViewHandler was developed by me for internal use at [PSK
 
 In 2016, PSK Syd decided to upgrade the systems to a ReactJS frontend. After that I've continually developed this project and created this open source version to be used by other companies and individuals.
 
-I can be reached at illuvatargames@gmail.com
+I can be reached at illuvatargames@gmail.com.
 
