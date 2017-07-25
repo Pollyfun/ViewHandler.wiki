@@ -1,5 +1,5 @@
 Create a html page.
-Include one of the interface files (local.js) and jQuery.
+Include one of the interface files (local.js) and jQuery. Make the paths relative to the page.
 ```javascript
 <script src="../../../Scripts/Interface/local.js"></script>
 <script src="../../../Scripts/External/jquery/1.12.4/jquery.min.js"></script>
