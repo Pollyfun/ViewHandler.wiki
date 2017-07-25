@@ -12,6 +12,8 @@ ViewHandler is a dynamic data grid used to present, filter, sort, group and summ
 * Create data with javascript and present it with the grid.
 
 ***
+## 
+## &nbsp;
 **Please use the sidebar on the right to navigate through this WIKI.**
 
 
