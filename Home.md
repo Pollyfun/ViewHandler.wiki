@@ -1,5 +1,5 @@
 # Welcome to the ViewHandler wiki!
-
+**Please use the sidebar on the right to navigate through this WIKI.**
 ## <span name="section-1">What Is ViewHandler?</span>
 ViewHandler is a dynamic data grid used to view, filter, sort, group and summarize json-retrieved data. It uses virutal rendering and supports SQL-queries against a local browser database.
 
@@ -13,7 +13,7 @@ ViewHandler is a dynamic data grid used to view, filter, sort, group and summari
 * Simplified support for Domino backends. Relevant view design and data is retrieved and presented.
 * Create data with javascript and present in the grid.
 
-**Please use the sidebar on the right to navigate through this WIKI.**
+
 
 
 
