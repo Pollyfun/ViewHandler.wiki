@@ -3,15 +3,22 @@
 **Please use the sidebar on the right to navigate through this WIKI.**
 
 1) <a href="#wiki-section-1">What Is ViewHandler?</a>
-2) <a href="#wiki-section-2">What Is ViewHandler For?</a>
-3) <a href="#wiki-section-3">What Problem Does ViewHandler Solve?</a>
-4) <a href="#wiki-section-4">What Design Principles Underlie ViewHandler?</a>
-5) <a href="#wiki-section-5">How Does ViewHandler Accomplish Its Goals?</a>
 
 
-<a name="section-1" href="Home#wiki-section-1">#</a> <b>What Is ViewHandler?</b>
+## <span name="section-1">What Is ViewHandler?</span>
+ViewHandler is a dynamic data grid used to view, filter, sort, group and summarize json-retrieved data. It uses virutal rendering and supports SQL-queries against a local browser database.
 
-ViewHandler is a dynamic data grid used to view, filter, sort, group and summarize json-retrieved data. It uses lazy loading and supports SQL-queries against a local browser database.
+###Key features
+* Virtual scrolling. Only a limited amount of rows are created in the DOM. Tens of thousands of rows supported.
+* Column configuration.
+* Combining and manipulating several datasources in the frontend using SQL before rendering the grid.
+* Overriding the DOM creation for full customization of the rows and cells.
+* Applying custom css-files for the grid.
+* Using any backend that provides json-output. 
+* Simplified support for Domino backends. Relevant view design and data is retrieved and presented.
+* Create data with javascript and present in the grid.
+
+
 
 
 
