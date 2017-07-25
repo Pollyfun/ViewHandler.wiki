@@ -1,5 +1,5 @@
 ## <span name="section-1">What is ViewHandler?</span>
-ViewHandler is a dynamic data grid used to present, filter, sort, group and summarize json-retrieved data. It uses virtual rendering and supports SQL-queries against a local browser database.
+ViewHandler is a dynamic data grid used to present, filter, sort, group and summarize json data. It uses virtual rendering and supports SQL-queries against a local browser database.
 
 ### Key features
 * Virtual scrolling. Only a limited amount of rows are created in the DOM. Tens of thousands of rows supported.
