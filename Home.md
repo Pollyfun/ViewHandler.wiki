@@ -3,7 +3,7 @@ ViewHandler is a dynamic data grid used to present, filter, sort, group and summ
 
 ### Key features
 * Virtual scrolling. Only a limited amount of rows are created in the DOM. Tens of thousands of rows supported.
-* Combining and manipulating several datasources in the frontend using SQL before rendering the grid.
+* Combining and manipulating several datasources using SQL in the frontend before rendering the grid.
 * Column configuration.
 * Applying custom css-files for the grid.
 * Overriding the DOM creation for full customization of the rows and cells.
