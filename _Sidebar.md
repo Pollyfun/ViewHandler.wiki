@@ -1,5 +1,5 @@
 **Getting started**
-* [Overview](https://github.com/Pollyfun/ViewHandler/wiki)
+* [Home](https://github.com/Pollyfun/ViewHandler/wiki)
 * [Installation](https://github.com/Pollyfun/ViewHandler/wiki/Installation)
 * [Hello world](https://github.com/Pollyfun/ViewHandler/wiki/Hello-world)
 
