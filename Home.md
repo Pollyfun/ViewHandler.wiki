@@ -11,9 +11,7 @@ ViewHandler is a dynamic data grid used to present, filter, sort, group and summ
 * Simplified support for Domino backends. Relevant view design and data is retrieved and presented.
 * Create data with javascript and present it with the grid.
 
-***
 ## 
-## &nbsp;
 **Please use the sidebar on the right to navigate through this WIKI.**
 
 
