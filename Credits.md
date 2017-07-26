@@ -4,7 +4,7 @@ In 2016, PSK Syd decided to upgrade the frontend of the systems to a ReactJS sol
 
 Most of the codebase has been rewritten, and some features I've added includes:
 
-* A new API for configuration of grids and columns.
+* A new API for configuring grids and columns.
 * An SQL database to store data in the browser.
 * Virtual rendering.
 * An interface-layer to allow any backend that produces json data.
