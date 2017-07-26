@@ -14,3 +14,7 @@ The internal dataflow of Viewhandler is documented [here](https://github.com/Pol
 
 ### External dependencies
 * [jQuery](https://github.com/jquery/jquery)
+
+## Unsupported browsers
+
+Internet Explorer 8 and earlier.
