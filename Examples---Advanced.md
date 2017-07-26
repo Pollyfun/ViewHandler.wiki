@@ -14,7 +14,7 @@
 
 * [Summary](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Summary/Example.html)
 
-* [Lazy loading](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.LazyLoading/Example.html)
+* [Virtual Rendering](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.VirtualRendering/Example.html)
 
 * [Localization](https://pollyfun.github.io/ViewHandler/ViewHandler/Examples/Wiki/Advanced.Localization/Example.html)
 
