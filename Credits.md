@@ -8,6 +8,7 @@ Most of the codebase has been rewritten, and some features I've added includes:
 * An SQL database do store data in the browser.
 * Virtual rendering.
 * An interface-layer to allow any backend that produces json data.
+* Unit tests with QUnit.
 
 I can be reached at illuvatargames@gmail.com.
 
